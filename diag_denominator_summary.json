@@ -1,0 +1,17 @@
+{
+ "li_consistent": {
+  "S1": true,
+  "S2": true,
+  "S3_agree": 8,
+  "R_min": 0.9875922339231917,
+  "R_max": 1.0133325598306617
+ },
+ "count_consistent": {
+  "S1": true,
+  "S2": true,
+  "S3_agree": 8,
+  "R_min": 0.9875926303899307,
+  "R_max": 1.0133299070018855
+ },
+ "max_relative_difference_between_denominators": 0.0013925069581368632
+}

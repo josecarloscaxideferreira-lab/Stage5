@@ -1,0 +1,20 @@
+--- frozen/predict_stage5.py
++++ reproduce/predict_reproduced.py
+@@ -1,7 +1,8 @@
++# Reproduction copy of frozen/predict_stage5.py. Only path changes (see DIFF_predict.txt).
+ # Prediction and S0 script for Stage 5 (zeros and density model only). Executed inline before this file was saved;
+ # the code below is the code that was executed. It uses no prime-sum data.
+ import numpy as np, json, math, hashlib, sys
+-sys.path.insert(0,'.')
++sys.path.insert(0,'reproduce')
+ from stage5_code import primitive_vals, zeros_upto, N_formula
+ from scipy.integrate import quad
+ from scipy.special import expi
+@@ -46,5 +47,5 @@
+     Wd=float(np.mean(2*(A*J0-B*J1)*np.log(xs)/den))
+     out['S0']=Wb/Wd; out['W_block']=Wb; out['W_dens']=Wd; out['n_block']=int(mb.sum())
+     pred[i]=out
+-json.dump(pred,open('predictions_stage5.json','w'),indent=1)
+-print("written; sha256", hashlib.sha256(open('predictions_stage5.json','rb').read()).hexdigest())
++json.dump(pred,open('outputs/predictions_reproduced.json','w'),indent=1)
++print("written; sha256", hashlib.sha256(open('outputs/predictions_reproduced.json','rb').read()).hexdigest())
