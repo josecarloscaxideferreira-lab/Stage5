@@ -1,0 +1,4 @@
+# Versions used for the reproduction on this machine. Other recent versions are likely to work.
+python==3.12.3
+numpy==2.5.4
+scipy==1.18.1
