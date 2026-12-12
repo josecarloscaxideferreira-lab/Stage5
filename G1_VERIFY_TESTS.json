@@ -1,0 +1,256 @@
+{
+ "cases": 35,
+ "freeze_tool_sha256": "3989077b96b8633c5428f6958d0b8faa7d9a06b47d512e6020e17b635f25733b",
+ "manifest_sha256": "9ff61255ba70d0d237250b099237330f8afdc456f73f82bf6ddfd0d81f58ae10",
+ "passed": 35,
+ "results": [
+  {
+   "actual_exit": 0,
+   "case": "P1_candidate_package_passes_exact_directory",
+   "expected_exit": 0,
+   "message": "RESULT: PASS",
+   "passed": true
+  },
+  {
+   "actual_exit": 0,
+   "case": "P2_manifest_inside_package_by_name_passes",
+   "expected_exit": 0,
+   "message": "RESULT: PASS",
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "N01_extra_file_rejected_in_exact_mode",
+   "expected_exit": 2,
+   "message": "  - extra file in package: stray.txt (F4)",
+   "passed": true
+  },
+  {
+   "actual_exit": 0,
+   "case": "N02_extra_file_allowed_only_with_flag",
+   "expected_exit": 0,
+   "message": "RESULT: PASS",
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "N03_subdirectory_rejected",
+   "expected_exit": 2,
+   "message": "  - subdirectory in package: sub (F4)",
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "N04_listed_file_replaced_by_symlink_to_outside_rejected",
+   "expected_exit": 2,
+   "message": "  - symbolic link in package: CALIBRATION_CONSTANTS_SCRIPT_v1.2.py (F4)",
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "N05_listed_file_replaced_by_symlink_inside_rejected",
+   "expected_exit": 2,
+   "message": "  - symbolic link in package: CALIBRATION_CONSTANTS_SCRIPT_v1.3.py (F4)",
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "N06_extra_symlink_rejected",
+   "expected_exit": 2,
+   "message": "  - symbolic link in package: link_extra (F4)",
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "N07_package_directory_that_is_a_symlink_rejected",
+   "expected_exit": 2,
+   "message": "  - package directory is a symbolic link or not a directory (F1)",
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "N08_manifest_that_is_a_symlink_rejected",
+   "expected_exit": 2,
+   "message": "  - manifest is not a regular file (F3)",
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "N09_absolute_path_rejected",
+   "expected_exit": 2,
+   "message": "  - absolute path: '/etc/hosts' (M4)",
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "N10_parent_traversal_rejected",
+   "expected_exit": 2,
+   "message": "  - non-normal path component: '../outside_secret.txt' (M4)",
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "N11_backslash_path_rejected",
+   "expected_exit": 2,
+   "message": "  - backslash in path: 'sub\\\\file.md' (M4)",
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "N12_nul_byte_path_rejected",
+   "expected_exit": 2,
+   "message": "  - NUL byte in path: 'bad\\x00name.md' (M4)",
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "N13_wrong_entry_count_rejected",
+   "expected_exit": 2,
+   "message": "  - required files missing from manifest: ['VERIFICATION_SCOPE_STATEMENT_v1.1.md'] (M3)",
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "N14_required_filename_missing_rejected",
+   "expected_exit": 2,
+   "message": "  - missing file: GOVERNANCE_LOG.md (F3)",
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "N15_entry_with_extra_key_rejected",
+   "expected_exit": 2,
+   "message": "  - an entry does not have exactly the keys path and sha256 (M2)",
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "N16_non_canonical_serialisation_rejected",
+   "expected_exit": 2,
+   "message": "  - manifest is not in canonical serialisation (M1)",
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "N17_uppercase_hex_rejected",
+   "expected_exit": 2,
+   "message": "  - hash mismatch: CALIBRATION_CONSTANTS_SCRIPT_v1.2.py (F3)",
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "N18_duplicate_path_rejected",
+   "expected_exit": 2,
+   "message": "  - hash mismatch: CALIBRATION_CONSTANTS_SCRIPT_v1.2.py (F3)",
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "N19_unsorted_paths_rejected",
+   "expected_exit": 2,
+   "message": "  - paths are not sorted (M4)",
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "N20_extra_top_level_key_rejected",
+   "expected_exit": 2,
+   "message": "  - top-level keys must be exactly ['excluded_by_design', 'files', 'generated_utc', 'package'] (M2)",
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "N21_manifest_hash_wrong_rejected",
+   "expected_exit": 2,
+   "message": "  - hash mismatch: CALIBRATION_CONSTANTS_SCRIPT_v1.2.py (F3)",
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "N22_one_byte_change_rejected",
+   "expected_exit": 2,
+   "message": "  - hash mismatch: CALIBRATION_SCRIPT_TEST_LOG_v1.3.json (F3)",
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "N23_missing_listed_file_rejected",
+   "expected_exit": 2,
+   "message": "  - missing file: CALIBRATION_SCRIPT_TEST_LOG_v1.4.json (F3)",
+   "passed": true
+  },
+  {
+   "actual_exit": 0,
+   "case": "F1_unchanged_package_freezes_and_snapshot_matches",
+   "expected_exit": 0,
+   "message": "FREEZE PRODUCED: manifest SHA-256 9ff61255ba70d0d237250b099237330f8afdc456f73f82bf6ddfd0d81f58ae10; 29 files snapshotted; output /tmp/g1_tests_84yz6w7f/frozen_o",
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "F2_file_changed_after_verification_refuses_freeze",
+   "expected_exit": 2,
+   "message": "REFUSED: exact-directory verification fails at freeze time: hash mismatch: CALIBRATION_VERIFY_v1.4.py (F3)",
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "F3_listed_file_swapped_for_symlink_after_verification_refuses_freeze",
+   "expected_exit": 2,
+   "message": "REFUSED: exact-directory verification fails at freeze time: symbolic link where a regular file is required: COMPARISON_POLICY_v1.4.md (F2); symbolic link in pac",
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "F4_extra_file_added_after_verification_refuses_freeze",
+   "expected_exit": 2,
+   "message": "REFUSED: exact-directory verification fails at freeze time: extra file in package: added_later.txt (F4)",
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "F5_record_for_different_package_directory_refuses_freeze",
+   "expected_exit": 2,
+   "message": "REFUSED: verification record is for a different package directory",
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "F6_record_for_different_manifest_refuses_freeze",
+   "expected_exit": 2,
+   "message": "REFUSED: verification record is for a different manifest, or the manifest has changed",
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "F7_record_from_allow_extra_run_refuses_freeze",
+   "expected_exit": 2,
+   "message": "REFUSED: verification record must come from an exact-directory verification",
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "F8_tampered_verification_record_refuses_freeze",
+   "expected_exit": 2,
+   "message": "REFUSED: file hashes changed since verification (time-of-check failure)",
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "F9_record_from_different_verifier_refuses_freeze",
+   "expected_exit": 2,
+   "message": "REFUSED: verification record was produced by a different verifier",
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "F10_existing_output_directory_refused",
+   "expected_exit": 2,
+   "message": "REFUSED: output directory already exists",
+   "passed": true
+  }
+ ],
+ "run_utc": "2026-12-12T18:59:23Z",
+ "tests_sha256": "6faccf425210db9ed53e3f76820224947960f28719aa6f83334e8b80d7c32f17",
+ "verifier_v2_sha256": "cea59ed15c8c43f1fb040e9d8847aa0c7762df335bfd09efed6e9a6fd26811a2"
+}
