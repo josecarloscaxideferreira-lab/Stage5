@@ -1,0 +1,332 @@
+# Research Programme: Goal, Progress and Current Position
+
+## 1. The goal of the investigation
+
+The central goal is to determine whether the **phase relationships between zeros of Dirichlet \(L\)-functions contain predictive information about fluctuations in the distribution of primes that is not already captured by conductor information or diagonal zero contributions alone.**
+
+The investigation compares three models:
+
+- **Model C — Conductor baseline:** predicts prime-distribution behaviour using conductor-level information.
+- **Model D — Diagonal zero model:** uses individual zero contributions but ignores interactions between distinct zeros.
+- **Model F — Full phase-resolved model:** includes both diagonal contributions and cross terms between distinct zeros.
+
+The essential comparison is:
+
+\[
+D \quad \text{versus} \quad F.
+\]
+
+In particular, we want to know whether the cross terms
+
+\[
+\sum_{\rho\ne\rho'}\Delta_\rho\overline{\Delta_{\rho'}}
+\]
+
+produce a measurable improvement in predicting prime-distribution fluctuations.
+
+This is not simply an exercise in calculating zeros or reproducing explicit-formula estimates. It is an empirical test of whether **phase information adds useful predictive power beyond aggregate spectral information**.
+
+A negative result is scientifically meaningful: if F does not outperform D, that is evidence against the predictive usefulness of the phase information under the tested construction.
+
+---
+
+## 2. What we have accomplished
+
+### Stage 5 — Initial computational investigation
+
+Stage 5 examined 20 selected characters and established a preliminary computational framework.
+
+Results included:
+- Successful reproduction of several frozen predictions.
+- Evidence that the spectral calculations were computationally feasible.
+- Some encouraging preliminary diagnostic results.
+
+However, the stage also exposed important weaknesses:
+- A zero near a search boundary was missed.
+- There was a primitive-versus-nonprimitive comparison mismatch.
+- Zero completeness was not rigorously certified.
+
+**Conclusion:** Stage 5 was a useful pilot, not conclusive evidence.
+
+### Stage 6 — Expanded zero verification
+
+Stage 6 substantially expanded the verification population.
+
+The held-out population consists of:
+- 268 independent character classes.
+- 8 conductor strata.
+- 8 real characters and 260 non-real conjugate pairs.
+
+At \(H=150\):
+
+| Result | Number |
+|---|---:|
+| Verification jobs | 268 |
+| Verified | 245 |
+| Not verified | 23 |
+| Failure rate | 8.58% |
+
+The 23 failures were diagnosed and recorded:
+- 12 lower-boundary omissions.
+- 1 lower-boundary phase-proximity failure.
+- 10 close-pair search omissions.
+
+At \(H=100\), the separate stability subset achieved 40/40 verified.
+
+The important achievement is not simply the verification rate. It is that failures were identified, diagnosed and retained rather than silently discarded or treated as successful calculations.
+
+**Conclusion:** Stage 6 has a substantially stronger numerical verification foundation than Stage 5, although numerical verification is not a rigorous mathematical proof of zero completeness or the Riemann hypothesis.
+
+### Development calibration — Designed, not yet executed
+
+The development pool contains 247 canonical character classes.
+
+A prospective readiness gate has been designed to determine whether calibration can proceed. Its conditions include:
+- At least 198 eligible verified classes.
+- Representation of every conductor.
+- Representation of at least one real character.
+- Representation of at least one non-real character.
+
+The calibration procedure estimates separate development-set constants for D and F:
+
+\[
+\widehat{\alpha}_M
+=
+\frac{1}{N}\sum_{\chi}
+\left(\log O_\chi-\log P_M(\chi)\right),
+\qquad M\in\{D,F\}.
+\]
+
+These constants will be frozen before held-out predictions are generated.
+
+**Current status:** Calibration has not been executed. No calibration constants have been calculated, and no held-out predictions have been generated.
+
+---
+
+## 3. The conductor-35 exploratory investigation
+
+A separate experiment examined the complex, odd primitive character \((0,1,4)\) of conductor 35.
+
+The purpose was to explore whether phase cross terms improved agreement between a finite-window zero prediction and observed prime fluctuations.
+
+The clean-window results were:
+
+| Quantity | Value |
+|---|---:|
+| Diagonal prediction D | 3.737 |
+| Full prediction F | 3.797 |
+| Observed mean | 2.514 |
+| Observed/full ratio | 0.66 |
+
+The cross-term contribution was approximately \(+0.060\).
+
+Thus, in this experiment, adding phase cross terms moved the prediction slightly further from the observation.
+
+The discrepancy persisted after:
+- Removing artificially capped observation points.
+- Extending the positive zero list from five to eleven zeros.
+- Correcting an erroneous density-factor argument.
+
+The proposed factor \(630/144\) was rejected because the prime-count normaliser excludes only finitely many primes:
+
+\[
+N(x)\sim\frac{x}{\log x}.
+\]
+
+The remaining scale discrepancy is approximately a factor of 1.5.
+
+Its origin is unresolved. The principal outstanding issues are:
+1. Whether the complex-character zero ordinates are being combined correctly.
+2. Whether the partial-summation remainder is significant at the experimental heights.
+3. Whether the discrepancy is universal or character-specific.
+
+**Conclusion:** This is an exploratory negative preliminary result. It is quarantined and cannot influence Stage 6 design, thresholds or interpretation.
+
+---
+
+## 4. Where we stand now
+
+The research programme is scientifically defined, but the main predictive experiment has not yet been executed.
+
+The current position is:
+
+| Component | Status |
+|---|---|
+| Stage 5 pilot | Completed; limitations documented |
+| Stage 6 zero verification | Completed |
+| Stage 6 verification reporting | Completed and reviewed |
+| Development readiness design | Specified |
+| Calibration implementation | Two defects identified |
+| Calibration constants | Not calculated |
+| G1 integrity freeze | Not completed |
+| G2 development verification | Not authorised |
+| Held-out predictions | Not generated |
+| Final D-versus-F comparison | Pending |
+
+### The immediate bottleneck
+
+Two calibration-code defects must be corrected:
+
+**Defect 1:** The calibration script processes numerical fields before completing the readiness check.
+
+The readiness gate must be evaluated first. A failed readiness condition must produce a clean readiness stop even if the numerical input contains malformed values.
+
+**Defect 2:** The calibration verifier does not independently verify all six residual CSV columns.
+
+It must verify the complete residual data and independently recompute the calibration constants from the raw development inputs.
+
+A negative-control test specification has been drafted, including the crucial conductor-3 failure combined with malformed numerical fields.
+
+The next sequence is:
+
+1. Correct both calibration scripts.
+2. Pass the negative controls and regression tests.
+3. Complete the G1 integrity freeze.
+4. Freeze the success and null-result criteria.
+5. Obtain explicit G2 authorisation.
+6. Perform development verification.
+7. Calculate and freeze calibration constants.
+8. Generate the held-out predictions.
+9. Compare C, D and F under the frozen criteria.
+
+The success criteria must be frozen in G1, before G2 authorisation and before development calibration can expose how F performs.
+
+---
+
+## 5. What would constitute a successful investigation?
+
+Success does not mean proving in advance that F is better.
+
+It means completing a controlled, reproducible experiment that answers the question.
+
+There are three scientifically meaningful possibilities:
+
+- **F outperforms D:** Evidence that phase relationships contribute predictive information beyond diagonal zero contributions.
+- **F performs comparably to D:** No demonstrated predictive advantage from the phase cross terms under the tested construction.
+- **F performs worse than D:** Evidence that the full phase-resolved construction, as implemented, does not improve prediction and may introduce additional predictive error.
+
+All three outcomes are informative.
+
+The experiment must also account for the conductor strata, treat each conjugacy class as one observation, and require a practically meaningful effect size—not merely a technically positive average.
+
+## 6. Overall assessment
+
+We have moved from an initial computational pilot to a substantially more rigorous, prospectively designed research programme.
+
+The numerical verification work is complete. The scientific question remains open. The exploratory conductor-35 result is not encouraging for the current phase-resolved construction, but it is not sufficient to settle the broader hypothesis.
+
+**The most important distinction is this: we have not yet tested the central hypothesis on the frozen Stage 6 held-out population.**
+
+That is the experiment everything is now working toward.
+
+Our immediate task is deliberately narrow: correct the two calibration-code defects, verify them, and complete the integrity freeze. We should not expand the mathematical or computational scope before that is done.
+
+**The ultimate objective remains simple: establish, with a reproducible out-of-sample experiment, whether the phases of Dirichlet \(L\)-function zeros tell us something about prime distribution that the conductor and diagonal zero information cannot.**
+
+**Conductor 35 Investigation History**
+
+### 1. Origin of the character
+
+Conductor 35 arose in the earlier Stage-1 / frozen-20 work (modulus 630 wheel).  
+Among the high-signal conductor groups, **conductor 35** was one of the five pairs for which low-lying zeros were computed:
+
+| Role at freeze (\(x=10^6\)) | Character | \(\gamma_1\) (approx) | Partial \(D\) |
+|-----------------------------|-----------|-----------------------|---------------|
+| Low                         | (0,2,2)   | 2.81                  | ≈ 0.33        |
+| High                        | **(0,1,4)** | **0.59**            | ≈ 3.6         |
+
+The high character \((0,1,4)\) was later selected for a finite-window cross-term test because its first zero (\(\gamma_1\approx0.59\)) sits in a useful intermediate regime: low enough for cross terms to matter, high enough that short-window variance is not extreme.
+
+### 2. Character identity (confirmed)
+
+- Local exponents (mod 9, 5, 7): \((a,b,c)=(0,1,4)\)
+- Complex, **odd** parity (\(\chi(-1)=-1\))
+- Primitive conductor = \(5\times7=35\)
+- Non-real → no real-character “+1” main term
+
+### 3. Zero lists obtained
+
+**Initial list (up to ~9.2)**  
+\[
+0.587,\; 3.300,\; 5.518,\; 7.451,\; 9.239
+\]
+Partial diagonal \(D\approx3.67\)
+
+**Extended list (up to ~17.7)**  
+Added: \(10.561,\; 11.533,\; 12.996,\; 15.478,\; 16.569,\; 17.715\)  
+→ 11 positive zeros, partial diagonal \(D\approx3.74\)
+
+Extending the list changed the finite-window prediction by only \(\approx+0.05\).
+
+### 4. Observation experiments
+
+**First (compromised) window**  
+- 12 points, some artificially capped at \(x=8\times10^6\)  
+- Mean \(A\cdot u\approx2.54\), std \(\approx1.20\)
+
+**Clean redesign**  
+- 12 equally spaced points, \(u\in[10.5,15.4]\) (\(x\approx3.6\times10^4\) to \(4.9\times10^6\))  
+- **No capping**  
+- Mean \(A\cdot u=2.514\), sample std \(=1.496\)  
+- Individual values ranged from 0.12 to 4.79
+
+The clean mean was essentially identical to the earlier capped mean → capping was **not** the source of the discrepancy.
+
+### 5. Predictions vs observation (clean window)
+
+| Quantity | Value |
+|----------|------:|
+| Diagonal \(D\) (11 zeros) | 3.737 |
+| Full finite-window prediction | 3.797 |
+| Observed clean mean | 2.514 |
+| Ratio observed / full prediction | ≈ 0.66 |
+
+Cross-term contribution in this window: only \(+0.060\).  
+Phase correction moved the prediction *slightly further* from the observation.
+
+### 6. Density-factor audit
+
+An intermediate derivation incorrectly inserted the factor  
+\[
+\frac{q}{\varphi(q)}=\frac{630}{144}\approx4.375.
+\]
+This was later corrected: because \(N(x)=\#\{p\le x:p\nmid630\}\) excludes only finitely many primes,
+
+\[
+N(x)\sim\frac{x}{\log x}\qquad\Rightarrow\qquad c=1.
+\]
+The original implementation (no extra density factor) was therefore consistent with the stated normaliser. Inserting 4.375 would have made the over-prediction far worse.
+
+### 7. Remaining open issues specific to conductor 35
+
+1. **Complex-character ordinate convention**  
+   For a complex character the functional equation relates zeros of \(L(s,\chi)\) to those of \(L(s,\bar\chi)\). It is not yet independently verified whether the implementation correctly combines:
+   - positive & negative ordinates of one \(L\)-function, or  
+   - positive ordinates of both \(\chi\) and \(\bar\chi\).
+
+2. **Partial-summation remainders**  
+   The leading \(1/\rho\) coefficient is plausible, but the size of the omitted terms at the actual experimental heights has not been quantified.
+
+3. **Nature of the scale mismatch**  
+   The persistent factor \(\approx1.5\) (prediction high) survived cleaning of the window and extension of the zero list. It may be:
+   - a global normalisation issue,
+   - a character-specific fluctuation,
+   - or a symptom of an incorrect zero-sum construction for complex characters.
+
+### 8. Status relative to Stage 6
+
+Conductor 35 is **quarantined**.  
+It is an exploratory diagnostic only. It must not influence Stage 6 thresholds, predictor definitions, readiness gates, or interpretation of the held-out experiment.
+
+### 9. Recommended next step *if* the thread is resumed
+
+1. Independently audit the complex-character zero-ordinate handling.  
+2. Only after that audit is clean, run a multi-character comparison at conductor 35 (both the high and low characters, same clean window) to test whether the scale mismatch is universal or character-specific.  
+3. Keep all protocols and results clearly labelled as exploratory and separate from Stage 6.
+
+---
+
+**Summary**  
+Conductor 35 supplied a clean negative preliminary result for the current finite-window phase-resolved implementation: the cross terms did not improve agreement and the absolute scale remains high by a factor of roughly 1.5. The discrepancy is real, not an artefact of capping or of an obvious density-factor error, but its mathematical origin is still unresolved.
+
+
