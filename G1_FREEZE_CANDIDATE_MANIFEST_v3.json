@@ -1,0 +1,91 @@
+{
+ "excluded_by_design": [
+  "GOVERNANCE_LOG.md (append-only; hash recorded at freeze time)",
+  "G1_VERIFY_TESTS_v3.json (output log; reproducible by running the tests against the frozen tools; excluded to avoid a self-referencing hash loop)",
+  "G1_FREEZE_CANDIDATE_MANIFEST_v2.json and G1_FREEZE_CANDIDATE_MANIFEST.json (earlier candidates, superseded, retained unchanged)"
+ ],
+ "files": [
+  {
+   "path": "CALIBRATION_CONSTANTS_SCRIPT_v1.5.py",
+   "sha256": "f5c55cbd6e2043266a9e561b9b5317624c2a4789578bc33d8c22a1a732801391"
+  },
+  {
+   "path": "CALIBRATION_SCRIPT_TEST_LOG_v1.6.json",
+   "sha256": "2f7144b5d617011f73b53e49b9eb4da823d08a1ee9f5704821816586d84fa5eb"
+  },
+  {
+   "path": "CALIBRATION_VERIFY_v1.6.py",
+   "sha256": "9f5bbeae30368fe457cf883c4115736b3189d88fabded405d6e5e59ed1ee9236"
+  },
+  {
+   "path": "COMPARISON_POLICY_v1.6.md",
+   "sha256": "b8129ac2d8f13eec5aa1424054bddff8bf1e5349132048af5a89268e2208e4c4"
+  },
+  {
+   "path": "DEVELOPMENT_CALIBRATION_CLASS_LIST.csv",
+   "sha256": "f5ec041d392008fe4847e5f8649680717053074d4e0a6c3dc066a59f23f1c8e1"
+  },
+  {
+   "path": "DEVELOPMENT_VERIFICATION_PROCEDURE_v1.1.md",
+   "sha256": "d31d40d8fcde74697859dd5a206b265c789405a82f79f8ef5b040f99e925cc30"
+  },
+  {
+   "path": "EXECUTION_ENVIRONMENT_ARTIFACTS_sandbox.json",
+   "sha256": "6e545a5abd0fc4143ef7c6e62aeb02663e3dd939057a80adaac277216738c7fa"
+  },
+  {
+   "path": "EXECUTION_ENVIRONMENT_SPEC_v1.1.md",
+   "sha256": "9b4d5b86fb72cb5d3b6badaefc5667b059b68603355ce8c253c1bc06277d3df0"
+  },
+  {
+   "path": "FINAL_CHECKS_v1.5.json",
+   "sha256": "6a0fd1c921b14676a673e73ed30fd8db2c458a0663b346a79d181d605429b73a"
+  },
+  {
+   "path": "FINAL_CHECKS_v1.5.py",
+   "sha256": "795460c7f44adca08843745e0574c180af4d021256f05da4e70275bfed6b95dd"
+  },
+  {
+   "path": "G1_FREEZE_v3.py",
+   "sha256": "764ee45a64a30ee5c2501b14aaac3ae519f3714f0683d98b3813cfdc6dbbcce3"
+  },
+  {
+   "path": "G1_VERIFY_MANIFEST_v4.py",
+   "sha256": "726f8f448b52b52871aafad1e6c9389e3b4ce9cb55e62c3da64372af8c0eecbc"
+  },
+  {
+   "path": "G1_VERIFY_TESTS_v3.py",
+   "sha256": "9e7f8528891fae9e92765e07f0d7164752f43472c9d40ad4d812284f6f09cd40"
+  },
+  {
+   "path": "NUMPY_BUILD_CONFIG_sandbox.json",
+   "sha256": "22a4b8d8b85e45a45833740fc9acc275bf92a8f0849f0bafa657725a77a24bf2"
+  },
+  {
+   "path": "NUMPY_BUILD_CONFIG_sandbox_RAW.txt",
+   "sha256": "c8ced6f183186d973f7057875fcba63cd49cd66ce027a2c1d8cf432343df3727"
+  },
+  {
+   "path": "REFERENCE_SELFTEST_sandbox_v1.1.json",
+   "sha256": "aa730fc61e47f54861da8babd9743853ba6ff47582555a63652242cc07393eaa"
+  },
+  {
+   "path": "STAGE6_CALIBRATION_ADDENDUM_v1.4_FOR_COUNTERSIGNATURE.md",
+   "sha256": "eae261e50e10bdf763909f7528efffb49811fe9e11a6b45d04e15a8116392bb8"
+  },
+  {
+   "path": "SUCCESS_NULL_CRITERIA_v1.0.md",
+   "sha256": "567cbc4716d683de88814ccae7631321c3f671a5745b8c5fe80644915cd1fda7"
+  },
+  {
+   "path": "TEST_CALIBRATION_SCRIPT_v1.6.py",
+   "sha256": "f91aa1f54236611b2b00fa7e20621402e4d6c4c681a409f681c0105019eeaf1e"
+  },
+  {
+   "path": "VERIFICATION_SCOPE_STATEMENT_v1.1.md",
+   "sha256": "b71058d3adccc78b84ebffa18f5e51a351a5c4e4ea6db7070e9f4082cd33cc10"
+  }
+ ],
+ "generated_utc": "2026-12-12T23:45:43Z",
+ "package": "G1 candidate v3 (not frozen; NOT freezable until the success and null criteria are completed, which changes this package)"
+}
