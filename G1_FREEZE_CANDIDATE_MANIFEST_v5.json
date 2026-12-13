@@ -1,0 +1,95 @@
+{
+ "excluded_by_design": [
+  "GOVERNANCE_LOG.md (append-only; hash recorded at freeze time)",
+  "Earlier candidates v1, v2, v3 and v4 (v4 failed verification because its fixed list predates the v1.7 harness; all superseded and retained unchanged)",
+  "The test log is included. It records the hashes of the verifier, freeze tool and tests only, never the manifest hash, so no hash loop exists."
+ ],
+ "files": [
+  {
+   "path": "CALIBRATION_CONSTANTS_SCRIPT_v1.5.py",
+   "sha256": "f5c55cbd6e2043266a9e561b9b5317624c2a4789578bc33d8c22a1a732801391"
+  },
+  {
+   "path": "CALIBRATION_SCRIPT_TEST_LOG_v1.7.json",
+   "sha256": "cbf5bf875560ce43cb63f3522b0be854b200265408531ee2372d64bba80f9118"
+  },
+  {
+   "path": "CALIBRATION_VERIFY_v1.7.py",
+   "sha256": "dd013bf9179db0db786d83637882638e0defc8c919920778948511f7060c48d1"
+  },
+  {
+   "path": "COMPARISON_POLICY_v1.7.md",
+   "sha256": "336c973765332c89d10b8cc9366c103d5f4e94471b3a938dd383bc6a8a83ac5f"
+  },
+  {
+   "path": "DEVELOPMENT_CALIBRATION_CLASS_LIST.csv",
+   "sha256": "f5ec041d392008fe4847e5f8649680717053074d4e0a6c3dc066a59f23f1c8e1"
+  },
+  {
+   "path": "DEVELOPMENT_VERIFICATION_PROCEDURE_v1.1.md",
+   "sha256": "d31d40d8fcde74697859dd5a206b265c789405a82f79f8ef5b040f99e925cc30"
+  },
+  {
+   "path": "EXECUTION_ENVIRONMENT_ARTIFACTS_sandbox.json",
+   "sha256": "6e545a5abd0fc4143ef7c6e62aeb02663e3dd939057a80adaac277216738c7fa"
+  },
+  {
+   "path": "EXECUTION_ENVIRONMENT_SPEC_v1.1.md",
+   "sha256": "9b4d5b86fb72cb5d3b6badaefc5667b059b68603355ce8c253c1bc06277d3df0"
+  },
+  {
+   "path": "FINAL_CHECKS_v1.5.json",
+   "sha256": "6a0fd1c921b14676a673e73ed30fd8db2c458a0663b346a79d181d605429b73a"
+  },
+  {
+   "path": "FINAL_CHECKS_v1.5.py",
+   "sha256": "795460c7f44adca08843745e0574c180af4d021256f05da4e70275bfed6b95dd"
+  },
+  {
+   "path": "G1_FREEZE_v5.py",
+   "sha256": "608e0cb82aa3e12ae0ec4b887fd35c636c9bbd4b6e1b7a2849d5d1c141d18c2b"
+  },
+  {
+   "path": "G1_VERIFY_MANIFEST_v5.py",
+   "sha256": "2297767356f2fd0fd8a6392cb9e02c8aca2744e1313084dc074b57ed2b1de362"
+  },
+  {
+   "path": "G1_VERIFY_TESTS_v5.json",
+   "sha256": "2da89313f5d02e45dbcb05733b2f74810d9ea10c83ef4fcb41c1e129a81dd679"
+  },
+  {
+   "path": "G1_VERIFY_TESTS_v5.py",
+   "sha256": "8070693f7f69563e6577965b93c1233a5b6a988ced1d21628260d51c301d9cdb"
+  },
+  {
+   "path": "NUMPY_BUILD_CONFIG_sandbox.json",
+   "sha256": "22a4b8d8b85e45a45833740fc9acc275bf92a8f0849f0bafa657725a77a24bf2"
+  },
+  {
+   "path": "NUMPY_BUILD_CONFIG_sandbox_RAW.txt",
+   "sha256": "c8ced6f183186d973f7057875fcba63cd49cd66ce027a2c1d8cf432343df3727"
+  },
+  {
+   "path": "REFERENCE_SELFTEST_sandbox_v1.1.json",
+   "sha256": "aa730fc61e47f54861da8babd9743853ba6ff47582555a63652242cc07393eaa"
+  },
+  {
+   "path": "STAGE6_CALIBRATION_ADDENDUM_v1.4_FOR_COUNTERSIGNATURE.md",
+   "sha256": "97614162f41c89203008c4efe966454b29672ccb8c335b5b35e395969e8e8786"
+  },
+  {
+   "path": "SUCCESS_NULL_CRITERIA_v1.1.md",
+   "sha256": "57af9dbce856f56ac7bb1dfc0fc770450e472b1badfdc9cb8e74517401a0caf9"
+  },
+  {
+   "path": "TEST_CALIBRATION_SCRIPT_v1.7.py",
+   "sha256": "97032cee2c74ddd5c96e68bd10c9c9ecc2f459b5a6cd7779ec504d6de39ae5c5"
+  },
+  {
+   "path": "VERIFICATION_SCOPE_STATEMENT_v1.1.md",
+   "sha256": "b71058d3adccc78b84ebffa18f5e51a351a5c4e4ea6db7070e9f4082cd33cc10"
+  }
+ ],
+ "generated_utc": "2026-12-12T23:59:08Z",
+ "package": "G1 candidate v5 (not frozen). Archive layout: the manifest at top level, the 21 entries under package/. NOT freezable until success and null criteria D3 to D5 are completed, which changes this package."
+}

@@ -1,0 +1,2086 @@
+{
+ "cases": 259,
+ "failed": 0,
+ "harness_sha256": "97032cee2c74ddd5c96e68bd10c9c9ecc2f459b5a6cd7779ec504d6de39ae5c5",
+ "passed": 259,
+ "platform": "Linux-6.18.44-fc-v1607-x86_64-with-glibc2.39",
+ "python": "3.12.3",
+ "results": [
+  {
+   "actual_exit": 0,
+   "case": "valid_all_conditions_pass",
+   "expected_exit": 0,
+   "message": "",
+   "new_output_written": true,
+   "passed": true
+  },
+  {
+   "actual_exit": 0,
+   "case": "diagnostic_table_is_complete_on_pass",
+   "expected_exit": 0,
+   "message": "",
+   "new_output_written": true,
+   "passed": true
+  },
+  {
+   "actual_exit": 0,
+   "case": "boundary_198_eligible_all_conditions_pass",
+   "expected_exit": 0,
+   "message": "",
+   "new_output_written": true,
+   "passed": true
+  },
+  {
+   "actual_exit": 4,
+   "case": "boundary_197_eligible_stops_on_condition_A",
+   "expected_exit": 4,
+   "message": "READINESS STOP: eligible 197 of 247 (minimum 198); failing conditions ['A_overall_eligibility']; failing conductors []; see READINESS_REPORT.json. No observed o",
+   "new_output_written": true,
+   "passed": true
+  },
+  {
+   "actual_exit": 4,
+   "case": "stop_leaves_inputs_unchanged_and_report_byte_identical",
+   "expected_exit": 4,
+   "message": "",
+   "new_output_written": true,
+   "passed": true
+  },
+  {
+   "actual_exit": 4,
+   "case": "missing_conductor_stops_although_count_sufficient",
+   "expected_exit": 4,
+   "message": "READINESS STOP: eligible 206 of 247 (minimum 198); failing conditions ['B1_conductor_coverage']; failing conductors ['3']; see READINESS_REPORT.json. No observe",
+   "new_output_written": true,
+   "passed": true
+  },
+  {
+   "actual_exit": 4,
+   "case": "missing_real_category_stops",
+   "expected_exit": 4,
+   "message": "READINESS STOP: eligible 242 of 247 (minimum 198); failing conditions ['B1_conductor_coverage', 'B2_real_character_coverage']; failing conductors ['3']; see REA",
+   "new_output_written": true,
+   "passed": true
+  },
+  {
+   "actual_exit": 4,
+   "case": "missing_non_real_category_stops",
+   "expected_exit": 4,
+   "message": "READINESS STOP: eligible 5 of 247 (minimum 198); failing conditions ['A_overall_eligibility', 'B1_conductor_coverage', 'B3_non_real_coverage']; failing conducto",
+   "new_output_written": true,
+   "passed": true
+  },
+  {
+   "actual_exit": 0,
+   "case": "withheld_singleton_stratum_with_opposite_parity_passes_gate",
+   "expected_exit": 0,
+   "message": "",
+   "new_output_written": true,
+   "passed": true
+  },
+  {
+   "actual_exit": 4,
+   "case": "no_eligible_classes_is_a_readiness_stop_not_refusal",
+   "expected_exit": 4,
+   "message": "READINESS STOP: eligible 0 of 247 (minimum 198); failing conditions ['A_overall_eligibility', 'B1_conductor_coverage', 'B2_real_character_coverage', 'B3_non_rea",
+   "new_output_written": true,
+   "passed": true
+  },
+  {
+   "actual_exit": 0,
+   "case": "threshold_formula_equals_exact_ceiling_1_to_1000",
+   "expected_exit": 0,
+   "message": "minimum_eligible(247)=198",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 0,
+   "case": "repeated_pass_runs_byte_identical",
+   "expected_exit": 0,
+   "message": "constants, residuals and readiness report identical; run records may differ by timestamp",
+   "new_output_written": true,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "malformed_eligible_O['abc']",
+   "expected_exit": 2,
+   "message": "REFUSED: malformed numeric token at O_full line 2 ('K001'): 'abc'",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "malformed_eligible_O['1_0']",
+   "expected_exit": 2,
+   "message": "REFUSED: malformed numeric token at O_full line 2 ('K001'): '1_0'",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "malformed_eligible_O['nan']",
+   "expected_exit": 2,
+   "message": "REFUSED: malformed numeric token at O_full line 2 ('K001'): 'nan'",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "malformed_eligible_O['NaN']",
+   "expected_exit": 2,
+   "message": "REFUSED: malformed numeric token at O_full line 2 ('K001'): 'NaN'",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "malformed_eligible_O['inf']",
+   "expected_exit": 2,
+   "message": "REFUSED: malformed numeric token at O_full line 2 ('K001'): 'inf'",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "malformed_eligible_O['-inf']",
+   "expected_exit": 2,
+   "message": "REFUSED: malformed numeric token at O_full line 2 ('K001'): '-inf'",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "malformed_eligible_O['Infinity']",
+   "expected_exit": 2,
+   "message": "REFUSED: malformed numeric token at O_full line 2 ('K001'): 'Infinity'",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "malformed_eligible_O['']",
+   "expected_exit": 2,
+   "message": "REFUSED: malformed numeric token at O_full line 2 ('K001'): ''",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "malformed_eligible_O[' 1.0']",
+   "expected_exit": 2,
+   "message": "REFUSED: malformed numeric token at O_full line 2 ('K001'): ' 1.0'",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "malformed_eligible_O['1.0 ']",
+   "expected_exit": 2,
+   "message": "REFUSED: malformed numeric token at O_full line 2 ('K001'): '1.0 '",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "malformed_eligible_O['np.float64(1.0)']",
+   "expected_exit": 2,
+   "message": "REFUSED: malformed numeric token at O_full line 2 ('K001'): 'np.float64(1.0)'",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "malformed_eligible_O['1e400']",
+   "expected_exit": 2,
+   "message": "REFUSED: non-finite value at O_full line 2 ('K001'): '1e400'",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "malformed_eligible_O['0']",
+   "expected_exit": 2,
+   "message": "REFUSED: non-positive value at O_full line 2 ('K001'): '0'",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "malformed_eligible_O['0.0']",
+   "expected_exit": 2,
+   "message": "REFUSED: non-positive value at O_full line 2 ('K001'): '0.0'",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "malformed_eligible_O['-1.0']",
+   "expected_exit": 2,
+   "message": "REFUSED: non-positive value at O_full line 2 ('K001'): '-1.0'",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "malformed_eligible_O['1,0']",
+   "expected_exit": 2,
+   "message": "REFUSED: malformed numeric token at O_full line 2 ('K001'): '1,0'",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "malformed_eligible_O['+-1']",
+   "expected_exit": 2,
+   "message": "REFUSED: malformed numeric token at O_full line 2 ('K001'): '+-1'",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "malformed_eligible_O['1.0.0']",
+   "expected_exit": 2,
+   "message": "REFUSED: malformed numeric token at O_full line 2 ('K001'): '1.0.0'",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "malformed_eligible_O['--1']",
+   "expected_exit": 2,
+   "message": "REFUSED: malformed numeric token at O_full line 2 ('K001'): '--1'",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "malformed_eligible_O['1e']",
+   "expected_exit": 2,
+   "message": "REFUSED: malformed numeric token at O_full line 2 ('K001'): '1e'",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "malformed_eligible_O['.']",
+   "expected_exit": 2,
+   "message": "REFUSED: malformed numeric token at O_full line 2 ('K001'): '.'",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "malformed_eligible_O['unavailable']",
+   "expected_exit": 2,
+   "message": "REFUSED: malformed numeric token at O_full line 2 ('K001'): 'unavailable'",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "malformed_eligible_O['UNAVAILABLE ']",
+   "expected_exit": 2,
+   "message": "REFUSED: malformed numeric token at O_full line 2 ('K001'): 'UNAVAILABLE '",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "malformed_eligible_O['NA']",
+   "expected_exit": 2,
+   "message": "REFUSED: malformed numeric token at O_full line 2 ('K001'): 'NA'",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "malformed_eligible_O['None']",
+   "expected_exit": 2,
+   "message": "REFUSED: malformed numeric token at O_full line 2 ('K001'): 'None'",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "malformed_eligible_O['null']",
+   "expected_exit": 2,
+   "message": "REFUSED: malformed numeric token at O_full line 2 ('K001'): 'null'",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "malformed_eligible_P_D['abc']",
+   "expected_exit": 2,
+   "message": "REFUSED: malformed numeric token at P_D line 2 ('K001'): 'abc'",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "malformed_eligible_P_D['1_0']",
+   "expected_exit": 2,
+   "message": "REFUSED: malformed numeric token at P_D line 2 ('K001'): '1_0'",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "malformed_eligible_P_D['nan']",
+   "expected_exit": 2,
+   "message": "REFUSED: malformed numeric token at P_D line 2 ('K001'): 'nan'",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "malformed_eligible_P_D['NaN']",
+   "expected_exit": 2,
+   "message": "REFUSED: malformed numeric token at P_D line 2 ('K001'): 'NaN'",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "malformed_eligible_P_D['inf']",
+   "expected_exit": 2,
+   "message": "REFUSED: malformed numeric token at P_D line 2 ('K001'): 'inf'",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "malformed_eligible_P_D['-inf']",
+   "expected_exit": 2,
+   "message": "REFUSED: malformed numeric token at P_D line 2 ('K001'): '-inf'",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "malformed_eligible_P_D['Infinity']",
+   "expected_exit": 2,
+   "message": "REFUSED: malformed numeric token at P_D line 2 ('K001'): 'Infinity'",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "malformed_eligible_P_D['']",
+   "expected_exit": 2,
+   "message": "REFUSED: malformed numeric token at P_D line 2 ('K001'): ''",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "malformed_eligible_P_D[' 1.0']",
+   "expected_exit": 2,
+   "message": "REFUSED: malformed numeric token at P_D line 2 ('K001'): ' 1.0'",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "malformed_eligible_P_D['1.0 ']",
+   "expected_exit": 2,
+   "message": "REFUSED: malformed numeric token at P_D line 2 ('K001'): '1.0 '",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "malformed_eligible_P_D['np.float64(1.0)']",
+   "expected_exit": 2,
+   "message": "REFUSED: malformed numeric token at P_D line 2 ('K001'): 'np.float64(1.0)'",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "malformed_eligible_P_D['1e400']",
+   "expected_exit": 2,
+   "message": "REFUSED: non-finite value at P_D line 2 ('K001'): '1e400'",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "malformed_eligible_P_D['0']",
+   "expected_exit": 2,
+   "message": "REFUSED: non-positive value at P_D line 2 ('K001'): '0'",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "malformed_eligible_P_D['0.0']",
+   "expected_exit": 2,
+   "message": "REFUSED: non-positive value at P_D line 2 ('K001'): '0.0'",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "malformed_eligible_P_D['-1.0']",
+   "expected_exit": 2,
+   "message": "REFUSED: non-positive value at P_D line 2 ('K001'): '-1.0'",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "malformed_eligible_P_D['1,0']",
+   "expected_exit": 2,
+   "message": "REFUSED: malformed numeric token at P_D line 2 ('K001'): '1,0'",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "malformed_eligible_P_D['+-1']",
+   "expected_exit": 2,
+   "message": "REFUSED: malformed numeric token at P_D line 2 ('K001'): '+-1'",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "malformed_eligible_P_D['1.0.0']",
+   "expected_exit": 2,
+   "message": "REFUSED: malformed numeric token at P_D line 2 ('K001'): '1.0.0'",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "malformed_eligible_P_D['--1']",
+   "expected_exit": 2,
+   "message": "REFUSED: malformed numeric token at P_D line 2 ('K001'): '--1'",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "malformed_eligible_P_D['1e']",
+   "expected_exit": 2,
+   "message": "REFUSED: malformed numeric token at P_D line 2 ('K001'): '1e'",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "malformed_eligible_P_D['.']",
+   "expected_exit": 2,
+   "message": "REFUSED: malformed numeric token at P_D line 2 ('K001'): '.'",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "malformed_eligible_P_D['unavailable']",
+   "expected_exit": 2,
+   "message": "REFUSED: malformed numeric token at P_D line 2 ('K001'): 'unavailable'",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "malformed_eligible_P_D['UNAVAILABLE ']",
+   "expected_exit": 2,
+   "message": "REFUSED: malformed numeric token at P_D line 2 ('K001'): 'UNAVAILABLE '",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "malformed_eligible_P_D['NA']",
+   "expected_exit": 2,
+   "message": "REFUSED: malformed numeric token at P_D line 2 ('K001'): 'NA'",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "malformed_eligible_P_D['None']",
+   "expected_exit": 2,
+   "message": "REFUSED: malformed numeric token at P_D line 2 ('K001'): 'None'",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "malformed_eligible_P_D['null']",
+   "expected_exit": 2,
+   "message": "REFUSED: malformed numeric token at P_D line 2 ('K001'): 'null'",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "malformed_eligible_P_F['abc']",
+   "expected_exit": 2,
+   "message": "REFUSED: malformed numeric token at P_F line 2 ('K001'): 'abc'",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "malformed_eligible_P_F['1_0']",
+   "expected_exit": 2,
+   "message": "REFUSED: malformed numeric token at P_F line 2 ('K001'): '1_0'",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "malformed_eligible_P_F['nan']",
+   "expected_exit": 2,
+   "message": "REFUSED: malformed numeric token at P_F line 2 ('K001'): 'nan'",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "malformed_eligible_P_F['NaN']",
+   "expected_exit": 2,
+   "message": "REFUSED: malformed numeric token at P_F line 2 ('K001'): 'NaN'",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "malformed_eligible_P_F['inf']",
+   "expected_exit": 2,
+   "message": "REFUSED: malformed numeric token at P_F line 2 ('K001'): 'inf'",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "malformed_eligible_P_F['-inf']",
+   "expected_exit": 2,
+   "message": "REFUSED: malformed numeric token at P_F line 2 ('K001'): '-inf'",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "malformed_eligible_P_F['Infinity']",
+   "expected_exit": 2,
+   "message": "REFUSED: malformed numeric token at P_F line 2 ('K001'): 'Infinity'",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "malformed_eligible_P_F['']",
+   "expected_exit": 2,
+   "message": "REFUSED: malformed numeric token at P_F line 2 ('K001'): ''",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "malformed_eligible_P_F[' 1.0']",
+   "expected_exit": 2,
+   "message": "REFUSED: malformed numeric token at P_F line 2 ('K001'): ' 1.0'",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "malformed_eligible_P_F['1.0 ']",
+   "expected_exit": 2,
+   "message": "REFUSED: malformed numeric token at P_F line 2 ('K001'): '1.0 '",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "malformed_eligible_P_F['np.float64(1.0)']",
+   "expected_exit": 2,
+   "message": "REFUSED: malformed numeric token at P_F line 2 ('K001'): 'np.float64(1.0)'",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "malformed_eligible_P_F['1e400']",
+   "expected_exit": 2,
+   "message": "REFUSED: non-finite value at P_F line 2 ('K001'): '1e400'",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "malformed_eligible_P_F['0']",
+   "expected_exit": 2,
+   "message": "REFUSED: non-positive value at P_F line 2 ('K001'): '0'",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "malformed_eligible_P_F['0.0']",
+   "expected_exit": 2,
+   "message": "REFUSED: non-positive value at P_F line 2 ('K001'): '0.0'",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "malformed_eligible_P_F['-1.0']",
+   "expected_exit": 2,
+   "message": "REFUSED: non-positive value at P_F line 2 ('K001'): '-1.0'",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "malformed_eligible_P_F['1,0']",
+   "expected_exit": 2,
+   "message": "REFUSED: malformed numeric token at P_F line 2 ('K001'): '1,0'",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "malformed_eligible_P_F['+-1']",
+   "expected_exit": 2,
+   "message": "REFUSED: malformed numeric token at P_F line 2 ('K001'): '+-1'",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "malformed_eligible_P_F['1.0.0']",
+   "expected_exit": 2,
+   "message": "REFUSED: malformed numeric token at P_F line 2 ('K001'): '1.0.0'",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "malformed_eligible_P_F['--1']",
+   "expected_exit": 2,
+   "message": "REFUSED: malformed numeric token at P_F line 2 ('K001'): '--1'",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "malformed_eligible_P_F['1e']",
+   "expected_exit": 2,
+   "message": "REFUSED: malformed numeric token at P_F line 2 ('K001'): '1e'",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "malformed_eligible_P_F['.']",
+   "expected_exit": 2,
+   "message": "REFUSED: malformed numeric token at P_F line 2 ('K001'): '.'",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "malformed_eligible_P_F['unavailable']",
+   "expected_exit": 2,
+   "message": "REFUSED: malformed numeric token at P_F line 2 ('K001'): 'unavailable'",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "malformed_eligible_P_F['UNAVAILABLE ']",
+   "expected_exit": 2,
+   "message": "REFUSED: malformed numeric token at P_F line 2 ('K001'): 'UNAVAILABLE '",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "malformed_eligible_P_F['NA']",
+   "expected_exit": 2,
+   "message": "REFUSED: malformed numeric token at P_F line 2 ('K001'): 'NA'",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "malformed_eligible_P_F['None']",
+   "expected_exit": 2,
+   "message": "REFUSED: malformed numeric token at P_F line 2 ('K001'): 'None'",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "malformed_eligible_P_F['null']",
+   "expected_exit": 2,
+   "message": "REFUSED: malformed numeric token at P_F line 2 ('K001'): 'null'",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "malformed_excluded_O['abc']",
+   "expected_exit": 2,
+   "message": "REFUSED: malformed numeric token at O_full line 242 ('K241'): 'abc'",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "malformed_excluded_O['1_0']",
+   "expected_exit": 2,
+   "message": "REFUSED: malformed numeric token at O_full line 242 ('K241'): '1_0'",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "malformed_excluded_O['nan']",
+   "expected_exit": 2,
+   "message": "REFUSED: malformed numeric token at O_full line 242 ('K241'): 'nan'",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "malformed_excluded_O['NaN']",
+   "expected_exit": 2,
+   "message": "REFUSED: malformed numeric token at O_full line 242 ('K241'): 'NaN'",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "malformed_excluded_O['inf']",
+   "expected_exit": 2,
+   "message": "REFUSED: malformed numeric token at O_full line 242 ('K241'): 'inf'",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "malformed_excluded_O['-inf']",
+   "expected_exit": 2,
+   "message": "REFUSED: malformed numeric token at O_full line 242 ('K241'): '-inf'",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "malformed_excluded_O['Infinity']",
+   "expected_exit": 2,
+   "message": "REFUSED: malformed numeric token at O_full line 242 ('K241'): 'Infinity'",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "malformed_excluded_O['']",
+   "expected_exit": 2,
+   "message": "REFUSED: malformed numeric token at O_full line 242 ('K241'): ''",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "malformed_excluded_O[' 1.0']",
+   "expected_exit": 2,
+   "message": "REFUSED: malformed numeric token at O_full line 242 ('K241'): ' 1.0'",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "malformed_excluded_O['1.0 ']",
+   "expected_exit": 2,
+   "message": "REFUSED: malformed numeric token at O_full line 242 ('K241'): '1.0 '",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "malformed_excluded_O['np.float64(1.0)']",
+   "expected_exit": 2,
+   "message": "REFUSED: malformed numeric token at O_full line 242 ('K241'): 'np.float64(1.0)'",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "malformed_excluded_O['1e400']",
+   "expected_exit": 2,
+   "message": "REFUSED: non-finite value at O_full line 242 ('K241'): '1e400'",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "malformed_excluded_O['0']",
+   "expected_exit": 2,
+   "message": "REFUSED: non-positive value at O_full line 242 ('K241'): '0'",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "malformed_excluded_O['0.0']",
+   "expected_exit": 2,
+   "message": "REFUSED: non-positive value at O_full line 242 ('K241'): '0.0'",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "malformed_excluded_O['-1.0']",
+   "expected_exit": 2,
+   "message": "REFUSED: non-positive value at O_full line 242 ('K241'): '-1.0'",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "malformed_excluded_O['1,0']",
+   "expected_exit": 2,
+   "message": "REFUSED: malformed numeric token at O_full line 242 ('K241'): '1,0'",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "malformed_excluded_O['+-1']",
+   "expected_exit": 2,
+   "message": "REFUSED: malformed numeric token at O_full line 242 ('K241'): '+-1'",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "malformed_excluded_O['1.0.0']",
+   "expected_exit": 2,
+   "message": "REFUSED: malformed numeric token at O_full line 242 ('K241'): '1.0.0'",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "malformed_excluded_O['--1']",
+   "expected_exit": 2,
+   "message": "REFUSED: malformed numeric token at O_full line 242 ('K241'): '--1'",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "malformed_excluded_O['1e']",
+   "expected_exit": 2,
+   "message": "REFUSED: malformed numeric token at O_full line 242 ('K241'): '1e'",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "malformed_excluded_O['.']",
+   "expected_exit": 2,
+   "message": "REFUSED: malformed numeric token at O_full line 242 ('K241'): '.'",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "malformed_excluded_O['unavailable']",
+   "expected_exit": 2,
+   "message": "REFUSED: malformed numeric token at O_full line 242 ('K241'): 'unavailable'",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "malformed_excluded_O['UNAVAILABLE ']",
+   "expected_exit": 2,
+   "message": "REFUSED: malformed numeric token at O_full line 242 ('K241'): 'UNAVAILABLE '",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "malformed_excluded_O['NA']",
+   "expected_exit": 2,
+   "message": "REFUSED: malformed numeric token at O_full line 242 ('K241'): 'NA'",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "malformed_excluded_O['None']",
+   "expected_exit": 2,
+   "message": "REFUSED: malformed numeric token at O_full line 242 ('K241'): 'None'",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "malformed_excluded_O['null']",
+   "expected_exit": 2,
+   "message": "REFUSED: malformed numeric token at O_full line 242 ('K241'): 'null'",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "malformed_excluded_P_D['abc']",
+   "expected_exit": 2,
+   "message": "REFUSED: excluded row must mark both predictions exactly as UNAVAILABLE at line 242 ('K241')",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "malformed_excluded_P_D['1_0']",
+   "expected_exit": 2,
+   "message": "REFUSED: excluded row must mark both predictions exactly as UNAVAILABLE at line 242 ('K241')",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "malformed_excluded_P_D['nan']",
+   "expected_exit": 2,
+   "message": "REFUSED: excluded row must mark both predictions exactly as UNAVAILABLE at line 242 ('K241')",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "malformed_excluded_P_D['NaN']",
+   "expected_exit": 2,
+   "message": "REFUSED: excluded row must mark both predictions exactly as UNAVAILABLE at line 242 ('K241')",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "malformed_excluded_P_D['inf']",
+   "expected_exit": 2,
+   "message": "REFUSED: excluded row must mark both predictions exactly as UNAVAILABLE at line 242 ('K241')",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "malformed_excluded_P_D['-inf']",
+   "expected_exit": 2,
+   "message": "REFUSED: excluded row must mark both predictions exactly as UNAVAILABLE at line 242 ('K241')",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "malformed_excluded_P_D['Infinity']",
+   "expected_exit": 2,
+   "message": "REFUSED: excluded row must mark both predictions exactly as UNAVAILABLE at line 242 ('K241')",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "malformed_excluded_P_D['']",
+   "expected_exit": 2,
+   "message": "REFUSED: excluded row must mark both predictions exactly as UNAVAILABLE at line 242 ('K241')",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "malformed_excluded_P_D[' 1.0']",
+   "expected_exit": 2,
+   "message": "REFUSED: excluded row must mark both predictions exactly as UNAVAILABLE at line 242 ('K241')",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "malformed_excluded_P_D['1.0 ']",
+   "expected_exit": 2,
+   "message": "REFUSED: excluded row must mark both predictions exactly as UNAVAILABLE at line 242 ('K241')",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "malformed_excluded_P_D['np.float64(1.0)']",
+   "expected_exit": 2,
+   "message": "REFUSED: excluded row must mark both predictions exactly as UNAVAILABLE at line 242 ('K241')",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "malformed_excluded_P_D['1e400']",
+   "expected_exit": 2,
+   "message": "REFUSED: excluded row must mark both predictions exactly as UNAVAILABLE at line 242 ('K241')",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "malformed_excluded_P_D['0']",
+   "expected_exit": 2,
+   "message": "REFUSED: excluded row must mark both predictions exactly as UNAVAILABLE at line 242 ('K241')",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "malformed_excluded_P_D['0.0']",
+   "expected_exit": 2,
+   "message": "REFUSED: excluded row must mark both predictions exactly as UNAVAILABLE at line 242 ('K241')",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "malformed_excluded_P_D['-1.0']",
+   "expected_exit": 2,
+   "message": "REFUSED: excluded row must mark both predictions exactly as UNAVAILABLE at line 242 ('K241')",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "malformed_excluded_P_D['1,0']",
+   "expected_exit": 2,
+   "message": "REFUSED: excluded row must mark both predictions exactly as UNAVAILABLE at line 242 ('K241')",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "malformed_excluded_P_D['+-1']",
+   "expected_exit": 2,
+   "message": "REFUSED: excluded row must mark both predictions exactly as UNAVAILABLE at line 242 ('K241')",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "malformed_excluded_P_D['1.0.0']",
+   "expected_exit": 2,
+   "message": "REFUSED: excluded row must mark both predictions exactly as UNAVAILABLE at line 242 ('K241')",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "malformed_excluded_P_D['--1']",
+   "expected_exit": 2,
+   "message": "REFUSED: excluded row must mark both predictions exactly as UNAVAILABLE at line 242 ('K241')",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "malformed_excluded_P_D['1e']",
+   "expected_exit": 2,
+   "message": "REFUSED: excluded row must mark both predictions exactly as UNAVAILABLE at line 242 ('K241')",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "malformed_excluded_P_D['.']",
+   "expected_exit": 2,
+   "message": "REFUSED: excluded row must mark both predictions exactly as UNAVAILABLE at line 242 ('K241')",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "malformed_excluded_P_D['unavailable']",
+   "expected_exit": 2,
+   "message": "REFUSED: excluded row must mark both predictions exactly as UNAVAILABLE at line 242 ('K241')",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "malformed_excluded_P_D['UNAVAILABLE ']",
+   "expected_exit": 2,
+   "message": "REFUSED: excluded row must mark both predictions exactly as UNAVAILABLE at line 242 ('K241')",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "malformed_excluded_P_D['NA']",
+   "expected_exit": 2,
+   "message": "REFUSED: excluded row must mark both predictions exactly as UNAVAILABLE at line 242 ('K241')",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "malformed_excluded_P_D['None']",
+   "expected_exit": 2,
+   "message": "REFUSED: excluded row must mark both predictions exactly as UNAVAILABLE at line 242 ('K241')",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "malformed_excluded_P_D['null']",
+   "expected_exit": 2,
+   "message": "REFUSED: excluded row must mark both predictions exactly as UNAVAILABLE at line 242 ('K241')",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "malformed_excluded_P_F['abc']",
+   "expected_exit": 2,
+   "message": "REFUSED: excluded row must mark both predictions exactly as UNAVAILABLE at line 242 ('K241')",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "malformed_excluded_P_F['1_0']",
+   "expected_exit": 2,
+   "message": "REFUSED: excluded row must mark both predictions exactly as UNAVAILABLE at line 242 ('K241')",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "malformed_excluded_P_F['nan']",
+   "expected_exit": 2,
+   "message": "REFUSED: excluded row must mark both predictions exactly as UNAVAILABLE at line 242 ('K241')",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "malformed_excluded_P_F['NaN']",
+   "expected_exit": 2,
+   "message": "REFUSED: excluded row must mark both predictions exactly as UNAVAILABLE at line 242 ('K241')",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "malformed_excluded_P_F['inf']",
+   "expected_exit": 2,
+   "message": "REFUSED: excluded row must mark both predictions exactly as UNAVAILABLE at line 242 ('K241')",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "malformed_excluded_P_F['-inf']",
+   "expected_exit": 2,
+   "message": "REFUSED: excluded row must mark both predictions exactly as UNAVAILABLE at line 242 ('K241')",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "malformed_excluded_P_F['Infinity']",
+   "expected_exit": 2,
+   "message": "REFUSED: excluded row must mark both predictions exactly as UNAVAILABLE at line 242 ('K241')",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "malformed_excluded_P_F['']",
+   "expected_exit": 2,
+   "message": "REFUSED: excluded row must mark both predictions exactly as UNAVAILABLE at line 242 ('K241')",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "malformed_excluded_P_F[' 1.0']",
+   "expected_exit": 2,
+   "message": "REFUSED: excluded row must mark both predictions exactly as UNAVAILABLE at line 242 ('K241')",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "malformed_excluded_P_F['1.0 ']",
+   "expected_exit": 2,
+   "message": "REFUSED: excluded row must mark both predictions exactly as UNAVAILABLE at line 242 ('K241')",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "malformed_excluded_P_F['np.float64(1.0)']",
+   "expected_exit": 2,
+   "message": "REFUSED: excluded row must mark both predictions exactly as UNAVAILABLE at line 242 ('K241')",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "malformed_excluded_P_F['1e400']",
+   "expected_exit": 2,
+   "message": "REFUSED: excluded row must mark both predictions exactly as UNAVAILABLE at line 242 ('K241')",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "malformed_excluded_P_F['0']",
+   "expected_exit": 2,
+   "message": "REFUSED: excluded row must mark both predictions exactly as UNAVAILABLE at line 242 ('K241')",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "malformed_excluded_P_F['0.0']",
+   "expected_exit": 2,
+   "message": "REFUSED: excluded row must mark both predictions exactly as UNAVAILABLE at line 242 ('K241')",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "malformed_excluded_P_F['-1.0']",
+   "expected_exit": 2,
+   "message": "REFUSED: excluded row must mark both predictions exactly as UNAVAILABLE at line 242 ('K241')",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "malformed_excluded_P_F['1,0']",
+   "expected_exit": 2,
+   "message": "REFUSED: excluded row must mark both predictions exactly as UNAVAILABLE at line 242 ('K241')",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "malformed_excluded_P_F['+-1']",
+   "expected_exit": 2,
+   "message": "REFUSED: excluded row must mark both predictions exactly as UNAVAILABLE at line 242 ('K241')",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "malformed_excluded_P_F['1.0.0']",
+   "expected_exit": 2,
+   "message": "REFUSED: excluded row must mark both predictions exactly as UNAVAILABLE at line 242 ('K241')",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "malformed_excluded_P_F['--1']",
+   "expected_exit": 2,
+   "message": "REFUSED: excluded row must mark both predictions exactly as UNAVAILABLE at line 242 ('K241')",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "malformed_excluded_P_F['1e']",
+   "expected_exit": 2,
+   "message": "REFUSED: excluded row must mark both predictions exactly as UNAVAILABLE at line 242 ('K241')",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "malformed_excluded_P_F['.']",
+   "expected_exit": 2,
+   "message": "REFUSED: excluded row must mark both predictions exactly as UNAVAILABLE at line 242 ('K241')",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "malformed_excluded_P_F['unavailable']",
+   "expected_exit": 2,
+   "message": "REFUSED: excluded row must mark both predictions exactly as UNAVAILABLE at line 242 ('K241')",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "malformed_excluded_P_F['UNAVAILABLE ']",
+   "expected_exit": 2,
+   "message": "REFUSED: excluded row must mark both predictions exactly as UNAVAILABLE at line 242 ('K241')",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "malformed_excluded_P_F['NA']",
+   "expected_exit": 2,
+   "message": "REFUSED: excluded row must mark both predictions exactly as UNAVAILABLE at line 242 ('K241')",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "malformed_excluded_P_F['None']",
+   "expected_exit": 2,
+   "message": "REFUSED: excluded row must mark both predictions exactly as UNAVAILABLE at line 242 ('K241')",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "malformed_excluded_P_F['null']",
+   "expected_exit": 2,
+   "message": "REFUSED: excluded row must mark both predictions exactly as UNAVAILABLE at line 242 ('K241')",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "excluded_row_with_numeric_P_D[1.5]",
+   "expected_exit": 2,
+   "message": "REFUSED: excluded row must mark both predictions exactly as UNAVAILABLE at line 242 ('K241')",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "excluded_row_with_numeric_P_D[0.75]",
+   "expected_exit": 2,
+   "message": "REFUSED: excluded row must mark both predictions exactly as UNAVAILABLE at line 242 ('K241')",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "excluded_row_with_numeric_P_F[1.5]",
+   "expected_exit": 2,
+   "message": "REFUSED: excluded row must mark both predictions exactly as UNAVAILABLE at line 242 ('K241')",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "excluded_row_with_numeric_P_F[0.75]",
+   "expected_exit": 2,
+   "message": "REFUSED: excluded row must mark both predictions exactly as UNAVAILABLE at line 242 ('K241')",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "excluded_row_with_both_predictions",
+   "expected_exit": 2,
+   "message": "REFUSED: excluded row must mark both predictions exactly as UNAVAILABLE at line 242 ('K241')",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "eligible_row_marked_UNAVAILABLE_P_D",
+   "expected_exit": 2,
+   "message": "REFUSED: malformed numeric token at P_D line 2 ('K001'): 'UNAVAILABLE'",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "eligible_row_marked_UNAVAILABLE_P_F",
+   "expected_exit": 2,
+   "message": "REFUSED: malformed numeric token at P_F line 2 ('K001'): 'UNAVAILABLE'",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "input_hash_mismatch_pool",
+   "expected_exit": 2,
+   "message": "REFUSED: input hash mismatch: pool table",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "input_hash_mismatch_frozen",
+   "expected_exit": 2,
+   "message": "REFUSED: input hash mismatch: frozen pool manifest",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "unexpected_class_identifier",
+   "expected_exit": 2,
+   "message": "REFUSED: unexpected class identifier at line 12 ('K999')",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "missing_class_identifier",
+   "expected_exit": 2,
+   "message": "REFUSED: pool has 246 rows, expected 247",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "duplicate_class",
+   "expected_exit": 2,
+   "message": "REFUSED: duplicate class_key in pool table",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "pool_parity_encoded_0_1_refused_manifest_uses_even_odd",
+   "expected_exit": 2,
+   "message": "REFUSED: parity must be one of ('even', 'odd') at line 2 ('K001')",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "frozen_parity_encoded_0_1_refused",
+   "expected_exit": 2,
+   "message": "REFUSED: parity must be one of ('even', 'odd') in frozen pool for 'K006'",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "invalid_is_real_value",
+   "expected_exit": 2,
+   "message": "REFUSED: is_real must be True or False at line 2 ('K001')",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "is_real_differs_from_frozen_manifest",
+   "expected_exit": 2,
+   "message": "REFUSED: conductor, parity or is_real of 'K051' differs from the frozen manifest",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "pool_conductor_differs_from_frozen",
+   "expected_exit": 2,
+   "message": "REFUSED: conductor, parity or is_real of 'K008' differs from the frozen manifest",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "frozen_manifest_missing_is_real",
+   "expected_exit": 2,
+   "message": "REFUSED: frozen pool lacks required columns: ['is_real']",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "pool_table_missing_is_real",
+   "expected_exit": 2,
+   "message": "REFUSED: pool table columns differ from the specification: ['class_key', 'conjugate_key', 'canonical', 'conductor', 'parity', 'status', 'eligible_D', 'eligible_",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "invalid_eligibility_flag",
+   "expected_exit": 2,
+   "message": "REFUSED: invalid eligibility flag at line 2 ('K001')",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "eligible_D_F_disagree",
+   "expected_exit": 2,
+   "message": "REFUSED: eligible_D and eligible_F disagree at line 2 ('K001')",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "eligible_but_not_verified",
+   "expected_exit": 2,
+   "message": "REFUSED: eligibility inconsistent with status at line 2 ('K001')",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "excluded_row_without_reason",
+   "expected_exit": 2,
+   "message": "REFUSED: excluded row lacks an exclusion reason at line 242 ('K241')",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "eligible_row_with_reason",
+   "expected_exit": 2,
+   "message": "REFUSED: eligible row carries an exclusion reason at line 2 ('K001')",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "conjugate_double_count",
+   "expected_exit": 2,
+   "message": "REFUSED: conjugate of K004 is also in the pool: double counting",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "non_canonical_flag",
+   "expected_exit": 2,
+   "message": "REFUSED: canonical flag is not True at line 2 ('K001')",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "negative_observed_value_eligible",
+   "expected_exit": 2,
+   "message": "REFUSED: non-positive value at O_full line 2 ('K001'): '-2.5'",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "zero_observed_value_excluded",
+   "expected_exit": 2,
+   "message": "REFUSED: non-positive value at O_full line 242 ('K241'): '0'",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "nonexistent_input_file",
+   "expected_exit": 2,
+   "message": "REFUSED: cannot read frozen pool manifest: [Errno 2] No such file or directory: '/tmp/calib_tests_v17_wlcjucka/no_such.csv'",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "missing_column_P_F",
+   "expected_exit": 2,
+   "message": "REFUSED: pool table columns differ from the specification: ['class_key', 'conjugate_key', 'canonical', 'conductor', 'parity', 'is_real', 'status', 'eligible_D',",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "unexpected_extra_column",
+   "expected_exit": 2,
+   "message": "REFUSED: pool table columns differ from the specification: ['class_key', 'conjugate_key', 'canonical', 'conductor', 'parity', 'is_real', 'status', 'eligible_D',",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "existing_output_directory_refused_and_untouched",
+   "expected_exit": 2,
+   "message": "marker unchanged=True; files added=[]; listing=['marker.txt']",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 3,
+   "case": "usage_error",
+   "expected_exit": 3,
+   "message": "usage: CALIBRATION_CONSTANTS_SCRIPT_v1.5.py MANIFEST.json OUTDIR",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 0,
+   "case": "verifier_agrees_and_reports_three_results",
+   "expected_exit": 0,
+   "message": "CONSTANTS_AGREE: PASS (alpha_D, alpha_F, alpha_common within 1e-12 in Decimal; max difference 1.924e-17)\nRESIDUALS_AGREE: PASS (207 eligible classes; all six columns in Decimal: class_key, log_O, log_P_D, log_P_F, L_D, L_F; all values finit",
+   "new_output_written": true,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "verifier_flags_tampered_constant",
+   "expected_exit": 2,
+   "message": "CONSTANTS_AGREE: FAIL (alpha_D differ beyond 1e-12 or are not finite)\nRESIDUALS_AGREE: PASS (207 eligible classes; all six columns in Decimal: class_key, log_O, log_P_D, log_P_F, L_D, L_F; all values finite; max difference 1.749e-16)\nELIGIB",
+   "new_output_written": true,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "verifier_flags_tampered_residual",
+   "expected_exit": 2,
+   "message": "CONSTANTS_AGREE: PASS (alpha_D, alpha_F, alpha_common within 1e-12 in Decimal; max difference 1.924e-17)\nRESIDUALS_AGREE: FAIL (columns differ beyond 1e-12 or are not finite: ['L_D'])\nELIGIBLE_SET_AGREE: PASS (207 eligible classes identical",
+   "new_output_written": true,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "verifier_flags_tampered_eligible_set",
+   "expected_exit": 2,
+   "message": "CONSTANTS_AGREE: PASS (alpha_D, alpha_F, alpha_common within 1e-12 in Decimal; max difference 1.924e-17)\nRESIDUALS_AGREE: PASS (207 eligible classes; all six columns in Decimal: class_key, log_O, log_P_D, log_P_F, L_D, L_F; all values finit",
+   "new_output_written": true,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "verifier_refuses_readiness_stop_output",
+   "expected_exit": 2,
+   "message": "CONSTANTS_AGREE: FAIL (no constants file; a readiness stop produces none)\nRESIDUALS_AGREE: FAIL (no residual file)\nELIGIBLE_SET_AGREE: FAIL (no eligible set recorded)",
+   "new_output_written": true,
+   "passed": true
+  },
+  {
+   "actual_exit": 4,
+   "case": "stop_with_malformed_numerics_and_conductor3_failure_exits_4",
+   "expected_exit": 4,
+   "message": "READINESS STOP: eligible 206 of 247 (minimum 198); failing conditions ['B1_conductor_coverage']; failing conductors ['3']; see READINESS_REPORT.json. No observe",
+   "new_output_written": true,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "readiness_pass_then_malformed_numeric_refused_no_output",
+   "expected_exit": 2,
+   "message": "REFUSED: malformed numeric token at O_full line 2 ('K001'): 'abc'",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 4,
+   "case": "stop_path_does_not_parse_excluded_predictions",
+   "expected_exit": 4,
+   "message": "READINESS STOP: eligible 0 of 247 (minimum 198); failing conditions ['A_overall_eligibility', 'B1_conductor_coverage', 'B2_real_character_coverage', 'B3_non_rea",
+   "new_output_written": true,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "metadata_error_refused_before_readiness",
+   "expected_exit": 2,
+   "message": "REFUSED: invalid status at line 2 ('K001'): 'BROKEN'",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 0,
+   "case": "threshold_script_and_verifier_equal_exact_ceiling_1_to_1000",
+   "expected_exit": 0,
+   "message": "verifier required_minimum(247)=198",
+   "new_output_written": false,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "verifier_flags_tampered_class_key",
+   "expected_exit": 2,
+   "message": "CONSTANTS_AGREE: PASS (alpha_D, alpha_F, alpha_common within 1e-12 in Decimal; max difference 1.924e-17)\nRESIDUALS_AGREE: FAIL (residual class identifiers differ from the eligible set)\nELIGIBLE_SET_AGREE: PASS (207 eligible classes identica",
+   "new_output_written": true,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "verifier_flags_tampered_log_O",
+   "expected_exit": 2,
+   "message": "CONSTANTS_AGREE: PASS (alpha_D, alpha_F, alpha_common within 1e-12 in Decimal; max difference 1.924e-17)\nRESIDUALS_AGREE: FAIL (columns differ beyond 1e-12 or are not finite: ['log_O'])\nELIGIBLE_SET_AGREE: PASS (207 eligible classes identic",
+   "new_output_written": true,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "verifier_flags_tampered_log_P_D",
+   "expected_exit": 2,
+   "message": "CONSTANTS_AGREE: PASS (alpha_D, alpha_F, alpha_common within 1e-12 in Decimal; max difference 1.924e-17)\nRESIDUALS_AGREE: FAIL (columns differ beyond 1e-12 or are not finite: ['log_P_D'])\nELIGIBLE_SET_AGREE: PASS (207 eligible classes ident",
+   "new_output_written": true,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "verifier_flags_tampered_log_P_F",
+   "expected_exit": 2,
+   "message": "CONSTANTS_AGREE: PASS (alpha_D, alpha_F, alpha_common within 1e-12 in Decimal; max difference 1.924e-17)\nRESIDUALS_AGREE: FAIL (columns differ beyond 1e-12 or are not finite: ['log_P_F'])\nELIGIBLE_SET_AGREE: PASS (207 eligible classes ident",
+   "new_output_written": true,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "verifier_flags_tampered_L_D",
+   "expected_exit": 2,
+   "message": "CONSTANTS_AGREE: PASS (alpha_D, alpha_F, alpha_common within 1e-12 in Decimal; max difference 1.924e-17)\nRESIDUALS_AGREE: FAIL (columns differ beyond 1e-12 or are not finite: ['L_D'])\nELIGIBLE_SET_AGREE: PASS (207 eligible classes identical",
+   "new_output_written": true,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "verifier_flags_tampered_L_F",
+   "expected_exit": 2,
+   "message": "CONSTANTS_AGREE: PASS (alpha_D, alpha_F, alpha_common within 1e-12 in Decimal; max difference 1.924e-17)\nRESIDUALS_AGREE: FAIL (columns differ beyond 1e-12 or are not finite: ['L_F'])\nELIGIBLE_SET_AGREE: PASS (207 eligible classes identical",
+   "new_output_written": true,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "verifier_v16_rejects_nan_in_log_O",
+   "expected_exit": 2,
+   "message": "CONSTANTS_AGREE: PASS (alpha_D, alpha_F, alpha_common within 1e-12 in Decimal; max difference 1.924e-17)\nRESIDUALS_AGREE: FAIL (columns differ beyond 1e-12 or are not finite: ['log_O'])\nELIGIBLE_SET_A",
+   "new_output_written": true,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "verifier_v16_rejects_inf_in_log_O",
+   "expected_exit": 2,
+   "message": "CONSTANTS_AGREE: PASS (alpha_D, alpha_F, alpha_common within 1e-12 in Decimal; max difference 1.924e-17)\nRESIDUALS_AGREE: FAIL (columns differ beyond 1e-12 or are not finite: ['log_O'])\nELIGIBLE_SET_A",
+   "new_output_written": true,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "verifier_v16_rejects_-inf_in_log_O",
+   "expected_exit": 2,
+   "message": "CONSTANTS_AGREE: PASS (alpha_D, alpha_F, alpha_common within 1e-12 in Decimal; max difference 1.924e-17)\nRESIDUALS_AGREE: FAIL (columns differ beyond 1e-12 or are not finite: ['log_O'])\nELIGIBLE_SET_A",
+   "new_output_written": true,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "verifier_v16_rejects_nan_in_log_P_D",
+   "expected_exit": 2,
+   "message": "CONSTANTS_AGREE: PASS (alpha_D, alpha_F, alpha_common within 1e-12 in Decimal; max difference 1.924e-17)\nRESIDUALS_AGREE: FAIL (columns differ beyond 1e-12 or are not finite: ['log_P_D'])\nELIGIBLE_SET",
+   "new_output_written": true,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "verifier_v16_rejects_inf_in_log_P_D",
+   "expected_exit": 2,
+   "message": "CONSTANTS_AGREE: PASS (alpha_D, alpha_F, alpha_common within 1e-12 in Decimal; max difference 1.924e-17)\nRESIDUALS_AGREE: FAIL (columns differ beyond 1e-12 or are not finite: ['log_P_D'])\nELIGIBLE_SET",
+   "new_output_written": true,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "verifier_v16_rejects_-inf_in_log_P_D",
+   "expected_exit": 2,
+   "message": "CONSTANTS_AGREE: PASS (alpha_D, alpha_F, alpha_common within 1e-12 in Decimal; max difference 1.924e-17)\nRESIDUALS_AGREE: FAIL (columns differ beyond 1e-12 or are not finite: ['log_P_D'])\nELIGIBLE_SET",
+   "new_output_written": true,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "verifier_v16_rejects_nan_in_log_P_F",
+   "expected_exit": 2,
+   "message": "CONSTANTS_AGREE: PASS (alpha_D, alpha_F, alpha_common within 1e-12 in Decimal; max difference 1.924e-17)\nRESIDUALS_AGREE: FAIL (columns differ beyond 1e-12 or are not finite: ['log_P_F'])\nELIGIBLE_SET",
+   "new_output_written": true,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "verifier_v16_rejects_inf_in_log_P_F",
+   "expected_exit": 2,
+   "message": "CONSTANTS_AGREE: PASS (alpha_D, alpha_F, alpha_common within 1e-12 in Decimal; max difference 1.924e-17)\nRESIDUALS_AGREE: FAIL (columns differ beyond 1e-12 or are not finite: ['log_P_F'])\nELIGIBLE_SET",
+   "new_output_written": true,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "verifier_v16_rejects_-inf_in_log_P_F",
+   "expected_exit": 2,
+   "message": "CONSTANTS_AGREE: PASS (alpha_D, alpha_F, alpha_common within 1e-12 in Decimal; max difference 1.924e-17)\nRESIDUALS_AGREE: FAIL (columns differ beyond 1e-12 or are not finite: ['log_P_F'])\nELIGIBLE_SET",
+   "new_output_written": true,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "verifier_v16_rejects_nan_in_L_D",
+   "expected_exit": 2,
+   "message": "CONSTANTS_AGREE: PASS (alpha_D, alpha_F, alpha_common within 1e-12 in Decimal; max difference 1.924e-17)\nRESIDUALS_AGREE: FAIL (columns differ beyond 1e-12 or are not finite: ['L_D'])\nELIGIBLE_SET_AGR",
+   "new_output_written": true,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "verifier_v16_rejects_inf_in_L_D",
+   "expected_exit": 2,
+   "message": "CONSTANTS_AGREE: PASS (alpha_D, alpha_F, alpha_common within 1e-12 in Decimal; max difference 1.924e-17)\nRESIDUALS_AGREE: FAIL (columns differ beyond 1e-12 or are not finite: ['L_D'])\nELIGIBLE_SET_AGR",
+   "new_output_written": true,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "verifier_v16_rejects_-inf_in_L_D",
+   "expected_exit": 2,
+   "message": "CONSTANTS_AGREE: PASS (alpha_D, alpha_F, alpha_common within 1e-12 in Decimal; max difference 1.924e-17)\nRESIDUALS_AGREE: FAIL (columns differ beyond 1e-12 or are not finite: ['L_D'])\nELIGIBLE_SET_AGR",
+   "new_output_written": true,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "verifier_v16_rejects_nan_in_L_F",
+   "expected_exit": 2,
+   "message": "CONSTANTS_AGREE: PASS (alpha_D, alpha_F, alpha_common within 1e-12 in Decimal; max difference 1.924e-17)\nRESIDUALS_AGREE: FAIL (columns differ beyond 1e-12 or are not finite: ['L_F'])\nELIGIBLE_SET_AGR",
+   "new_output_written": true,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "verifier_v16_rejects_inf_in_L_F",
+   "expected_exit": 2,
+   "message": "CONSTANTS_AGREE: PASS (alpha_D, alpha_F, alpha_common within 1e-12 in Decimal; max difference 1.924e-17)\nRESIDUALS_AGREE: FAIL (columns differ beyond 1e-12 or are not finite: ['L_F'])\nELIGIBLE_SET_AGR",
+   "new_output_written": true,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "verifier_v16_rejects_-inf_in_L_F",
+   "expected_exit": 2,
+   "message": "CONSTANTS_AGREE: PASS (alpha_D, alpha_F, alpha_common within 1e-12 in Decimal; max difference 1.924e-17)\nRESIDUALS_AGREE: FAIL (columns differ beyond 1e-12 or are not finite: ['L_F'])\nELIGIBLE_SET_AGR",
+   "new_output_written": true,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "verifier_v16_rejects_ragged_short_row",
+   "expected_exit": 2,
+   "message": "CONSTANTS_AGREE: PASS (alpha_D, alpha_F, alpha_common within 1e-12 in Decimal; max difference 1.924e-17)\nRESIDUALS_AGREE: FAIL (malformed residual row at line 2 (expected 6 fields, found 5))\nELIGIBLE_",
+   "new_output_written": true,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "verifier_v16_rejects_ragged_long_row",
+   "expected_exit": 2,
+   "message": "CONSTANTS_AGREE: PASS (alpha_D, alpha_F, alpha_common within 1e-12 in Decimal; max difference 1.924e-17)\nRESIDUALS_AGREE: FAIL (malformed residual row at line 2 (expected 6 fields, found 7))\nELIGIBLE_",
+   "new_output_written": true,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "verifier_v16_rejects_non_numeric_L_D",
+   "expected_exit": 2,
+   "message": "CONSTANTS_AGREE: PASS (alpha_D, alpha_F, alpha_common within 1e-12 in Decimal; max difference 1.924e-17)\nRESIDUALS_AGREE: FAIL (columns differ beyond 1e-12 or are not finite: ['L_D'])\nELIGIBLE_SET_AGR",
+   "new_output_written": true,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "verifier_v16_rejects_missing_residual_row",
+   "expected_exit": 2,
+   "message": "CONSTANTS_AGREE: PASS (alpha_D, alpha_F, alpha_common within 1e-12 in Decimal; max difference 1.924e-17)\nRESIDUALS_AGREE: FAIL (residual class identifiers differ from the eligible set)\nELIGIBLE_SET_AG",
+   "new_output_written": true,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "verifier_v16_rejects_empty_residual_file",
+   "expected_exit": 2,
+   "message": "CONSTANTS_AGREE: PASS (alpha_D, alpha_F, alpha_common within 1e-12 in Decimal; max difference 1.924e-17)\nRESIDUALS_AGREE: FAIL (residual header differs from ['class_key', 'log_O', 'log_P_D', 'log_P_F'",
+   "new_output_written": true,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "NC3_consistent_wrong_constant_D_only_rejected",
+   "expected_exit": 2,
+   "message": "internally consistent=True; CONSTANTS_AGREE: FAIL (alpha_D, alpha_common differ beyond 1e-12 or are not finite)\nRESIDUALS_AGREE: FAIL (columns differ beyond 1e-12 or are not finite: ['L_D'])\nELIGIBLE_SET_AGRE",
+   "new_output_written": true,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "NC3_consistent_wrong_constant_F_only_rejected",
+   "expected_exit": 2,
+   "message": "internally consistent=True; CONSTANTS_AGREE: FAIL (alpha_F, alpha_common differ beyond 1e-12 or are not finite)\nRESIDUALS_AGREE: FAIL (columns differ beyond 1e-12 or are not finite: ['L_F'])\nELIGIBLE_SET_AGRE",
+   "new_output_written": true,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "NC3_consistent_wrong_constant_both_rejected",
+   "expected_exit": 2,
+   "message": "internally consistent=True; CONSTANTS_AGREE: FAIL (alpha_D, alpha_F, alpha_common differ beyond 1e-12 or are not finite)\nRESIDUALS_AGREE: FAIL (columns differ beyond 1e-12 or are not finite: ['L_D', 'L_F'])\nE",
+   "new_output_written": true,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "verifier_v17_rejects_NaN_in_alpha_D",
+   "expected_exit": 2,
+   "message": "CONSTANTS_AGREE: FAIL (non-standard JSON constant 'NaN' in the constants file)\nRESIDUALS_AGREE: FAIL (constants file unreadable)\nELIGIBLE_SET_AGREE: FAIL (constants file unreadable)",
+   "new_output_written": true,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "verifier_v17_rejects_Infinity_in_alpha_D",
+   "expected_exit": 2,
+   "message": "CONSTANTS_AGREE: FAIL (non-standard JSON constant 'Infinity' in the constants file)\nRESIDUALS_AGREE: FAIL (constants file unreadable)\nELIGIBLE_SET_AGREE: FAIL (constants file unreadable)",
+   "new_output_written": true,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "verifier_v17_rejects_-Infinity_in_alpha_D",
+   "expected_exit": 2,
+   "message": "CONSTANTS_AGREE: FAIL (non-standard JSON constant '-Infinity' in the constants file)\nRESIDUALS_AGREE: FAIL (constants file unreadable)\nELIGIBLE_SET_AGREE: FAIL (constants file unreadable)",
+   "new_output_written": true,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "verifier_v17_rejects_NaN_in_alpha_F",
+   "expected_exit": 2,
+   "message": "CONSTANTS_AGREE: FAIL (non-standard JSON constant 'NaN' in the constants file)\nRESIDUALS_AGREE: FAIL (constants file unreadable)\nELIGIBLE_SET_AGREE: FAIL (constants file unreadable)",
+   "new_output_written": true,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "verifier_v17_rejects_Infinity_in_alpha_F",
+   "expected_exit": 2,
+   "message": "CONSTANTS_AGREE: FAIL (non-standard JSON constant 'Infinity' in the constants file)\nRESIDUALS_AGREE: FAIL (constants file unreadable)\nELIGIBLE_SET_AGREE: FAIL (constants file unreadable)",
+   "new_output_written": true,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "verifier_v17_rejects_-Infinity_in_alpha_F",
+   "expected_exit": 2,
+   "message": "CONSTANTS_AGREE: FAIL (non-standard JSON constant '-Infinity' in the constants file)\nRESIDUALS_AGREE: FAIL (constants file unreadable)\nELIGIBLE_SET_AGREE: FAIL (constants file unreadable)",
+   "new_output_written": true,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "verifier_v17_rejects_NaN_in_alpha_common",
+   "expected_exit": 2,
+   "message": "CONSTANTS_AGREE: FAIL (non-standard JSON constant 'NaN' in the constants file)\nRESIDUALS_AGREE: FAIL (constants file unreadable)\nELIGIBLE_SET_AGREE: FAIL (constants file unreadable)",
+   "new_output_written": true,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "verifier_v17_rejects_Infinity_in_alpha_common",
+   "expected_exit": 2,
+   "message": "CONSTANTS_AGREE: FAIL (non-standard JSON constant 'Infinity' in the constants file)\nRESIDUALS_AGREE: FAIL (constants file unreadable)\nELIGIBLE_SET_AGREE: FAIL (constants file unreadable)",
+   "new_output_written": true,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "verifier_v17_rejects_-Infinity_in_alpha_common",
+   "expected_exit": 2,
+   "message": "CONSTANTS_AGREE: FAIL (non-standard JSON constant '-Infinity' in the constants file)\nRESIDUALS_AGREE: FAIL (constants file unreadable)\nELIGIBLE_SET_AGREE: FAIL (constants file unreadable)",
+   "new_output_written": true,
+   "passed": true
+  },
+  {
+   "actual_exit": 0,
+   "case": "verifier_v17_alpha_D_offset_1e-13_within_tolerance",
+   "expected_exit": 0,
+   "message": "CONSTANTS_AGREE: PASS (alpha_D, alpha_F, alpha_common within 1e-12 in Decimal; max difference 9.998e-14)\nRESIDUALS_AGREE: PASS (207 eligible classes; all six co",
+   "new_output_written": true,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "verifier_v17_alpha_D_offset_1e-11_beyond_tolerance",
+   "expected_exit": 2,
+   "message": "CONSTANTS_AGREE: FAIL (alpha_D differ beyond 1e-12 or are not finite)\nRESIDUALS_AGREE: PASS (207 eligible classes; all six columns in Decimal: class_key, log_O,",
+   "new_output_written": true,
+   "passed": true
+  },
+  {
+   "actual_exit": 0,
+   "case": "verifier_v17_L_D_offset_1e-13_within_tolerance",
+   "expected_exit": 0,
+   "message": "CONSTANTS_AGREE: PASS (alpha_D, alpha_F, alpha_common within 1e-12 in Decimal; max difference 1.924e-17)\nRESIDUALS_AGREE: PASS (207 eligible classes; all six co",
+   "new_output_written": true,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "verifier_v17_L_D_offset_1e-11_beyond_tolerance",
+   "expected_exit": 2,
+   "message": "CONSTANTS_AGREE: PASS (alpha_D, alpha_F, alpha_common within 1e-12 in Decimal; max difference 1.924e-17)\nRESIDUALS_AGREE: FAIL (columns differ beyond 1e-12 or a",
+   "new_output_written": true,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "verifier_v17_rejects_token_Infinity_in_L_D",
+   "expected_exit": 2,
+   "message": "CONSTANTS_AGREE: PASS (alpha_D, alpha_F, alpha_common within 1e-12 in Decimal; max difference 1.924e-17)\nRESIDUALS_AGREE: FAIL (columns differ beyond 1e-12 or a",
+   "new_output_written": true,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "verifier_v17_rejects_token_NaN_in_L_D",
+   "expected_exit": 2,
+   "message": "CONSTANTS_AGREE: PASS (alpha_D, alpha_F, alpha_common within 1e-12 in Decimal; max difference 1.924e-17)\nRESIDUALS_AGREE: FAIL (columns differ beyond 1e-12 or a",
+   "new_output_written": true,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "verifier_v17_rejects_token_1_0_in_L_D",
+   "expected_exit": 2,
+   "message": "CONSTANTS_AGREE: PASS (alpha_D, alpha_F, alpha_common within 1e-12 in Decimal; max difference 1.924e-17)\nRESIDUALS_AGREE: FAIL (columns differ beyond 1e-12 or a",
+   "new_output_written": true,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "verifier_v17_rejects_token_0.5_in_L_D",
+   "expected_exit": 2,
+   "message": "CONSTANTS_AGREE: PASS (alpha_D, alpha_F, alpha_common within 1e-12 in Decimal; max difference 1.924e-17)\nRESIDUALS_AGREE: FAIL (columns differ beyond 1e-12 or a",
+   "new_output_written": true,
+   "passed": true
+  },
+  {
+   "actual_exit": 2,
+   "case": "verifier_v17_rejects_token_0x1p-3_in_L_D",
+   "expected_exit": 2,
+   "message": "CONSTANTS_AGREE: PASS (alpha_D, alpha_F, alpha_common within 1e-12 in Decimal; max difference 1.924e-17)\nRESIDUALS_AGREE: FAIL (columns differ beyond 1e-12 or a",
+   "new_output_written": true,
+   "passed": true
+  },
+  {
+   "actual_exit": 0,
+   "case": "no_dynamic_evaluation_or_numpy_in_code",
+   "expected_exit": 0,
+   "message": "no eval call=True; no numpy=True",
+   "new_output_written": false,
+   "passed": true
+  }
+ ],
+ "run_utc": "2026-12-12T23:56:45Z",
+ "schema": "predictions for eligible classes only; excluded rows carry UNAVAILABLE; parity even/odd; is_real True/False; readiness gate v1.4 (conductor + real + non-real)",
+ "script_sha256": "f5c55cbd6e2043266a9e561b9b5317624c2a4789578bc33d8c22a1a732801391",
+ "verifier_sha256": "dd013bf9179db0db786d83637882638e0defc8c919920778948511f7060c48d1"
+}
