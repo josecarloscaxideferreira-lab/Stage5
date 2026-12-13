@@ -1,0 +1,11 @@
+{
+ "model": "log O = a + b log d",
+ "a": -1.6207592431817355,
+ "b": 0.4652315876463268,
+ "training": "247 canonical development classes (protocol v4 section 5)",
+ "fit": "ordinary least squares on log O vs log d, unweighted, one row per canonical class",
+ "r2_log_scale": 0.7535756077399652,
+ "training_file_sha256": "63642417f92b5bbd244ff84996967f625cb5b30cbeb61c38b1eaec54ef170caf",
+ "records_file_sha256": "2935ed6eb11ab1c1e09cead5d5b4b357aea8171f71936ef0f8f9ab3104d90f55",
+ "n": 247
+}
