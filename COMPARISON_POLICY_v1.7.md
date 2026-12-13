@@ -1,0 +1,31 @@
+# COMPARISON POLICY v1.7 (what the independent verifier establishes, and what it does not)
+Supersedes v1.6 (retained unchanged). The verifier is self-contained, shares no code with the calibration script, and works in Decimal throughout.
+
+Arithmetic and parsing
+- Supplied numbers are parsed from their text by a strict grammar and converted with Decimal(text). Nothing supplied is converted with float().
+- Recomputed logarithms are 60-digit Decimal.ln values. Sums and means are Decimal.
+- Every supplied and recomputed value must be finite. Non-finite values are rejected before any arithmetic.
+- Non-standard JSON constants (NaN, Infinity, -Infinity) are rejected when the constants file is loaded. A constants file containing them fails CONSTANTS_AGREE.
+- Tolerance: absolute difference <= 1e-12, as a Decimal comparison, applied to each of the three constants and each of the six residual columns.
+- Display only: the maximum difference is formatted as a float for printing. The comparison itself is never made in float.
+
+Three results, reported on separate lines
+1. CONSTANTS_AGREE: alpha_D, alpha_F and alpha_common agree with recomputed values. alpha_common is recomputed, not assumed to equal (alpha_D + alpha_F)/2.
+2. RESIDUALS_AGREE: for every eligible class, all six columns agree with recomputed values: class_key (exact), log_O, log_P_D, log_P_F, L_D, L_F. Row width is checked before any field is read. Malformed, ragged, missing or extra rows fail, and the failing columns are named.
+3. ELIGIBLE_SET_AGREE: the eligible keys in the residual file, the constants file and the recomputed set are identical. Counts and excluded predictor fields (exactly UNAVAILABLE) agree. The four readiness conditions are recomputed with an independent expression of the 80 percent ceiling and must match READINESS_REPORT.json.
+
+Fail-closed: any unexpected error is reported as a failure of all three results, with exit 2.
+
+Controls in the harness (259 of 259 synthetic cases), each named individually in the log
+- NaN, Infinity and -Infinity in each of alpha_D, alpha_F and alpha_common (9 cases).
+- Tolerance boundaries: a constant offset of 1e-13 passes; 1e-11 fails. A residual offset of 1e-13 passes; 1e-11 fails.
+- Non-finite and malformed residual tokens in each numeric column; ragged short and long rows; non-numeric values; a missing row; an empty file.
+- NC3: residuals and constants shifted together so that they stay internally consistent. These are rejected, because the recomputation from the raw inputs is independent.
+
+Not claimed by the verifier
+- That the observed values or predictions are correct. These are upstream inputs, governed by the development verification procedure and the execution gate.
+- That any zero list is complete. The limitations U1 to U4 of procedure v1.1 are inherited.
+- That the calibration script's readiness logic is correct as code. That is a separate code review.
+- Anything about a readiness stop. A stop produces no constants, so all three results are reported as FAIL, with the reason.
+- The adequacy of the readiness gate as a representativeness safeguard.
+- Any statistical result. The verifier does not compute Delta, the outcome categories or the success or null criteria.
