@@ -1,0 +1,12 @@
+{
+ "a": "-1.6207592431817355",
+ "b": "0.4652315876463268",
+ "baseline_mse_log_scale": "0.1339017351",
+ "class_list_sha256": "f5ec041d392008fe4847e5f8649680717053074d4e0a6c3dc066a59f23f1c8e1",
+ "model_file_sha256": "ece7dd201dc439fc4bcab3a307fa4ae964ef3973be11be77103f6d608fdeb68b",
+ "multiplier_selected": null,
+ "n_classes": 247,
+ "note": "Baseline statistic only. No threshold is selected by this script.",
+ "r2_sum_of_squares": "0.753576",
+ "residual_sd_n_minus_1": "0.3667"
+}
