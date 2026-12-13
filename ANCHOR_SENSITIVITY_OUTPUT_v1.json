@@ -1,0 +1,24 @@
+{
+ "divisor_n_minus_1_sample_variance_of_residuals": {
+  "anchor_at_0.05": "0.0067223026",
+  "mse": "0.1344460511"
+ },
+ "divisor_n_minus_2_unbiased_error_variance_estimate": {
+  "anchor_at_0.05": "0.0067497405",
+  "mse": "0.1349948105"
+ },
+ "divisor_n_population_mean": {
+  "anchor_at_0.05": "0.0066950868",
+  "mse": "0.1339017351"
+ },
+ "divisor_selected": null,
+ "in_sample_note": "The frozen C model was fitted on these 247 classes, so the residuals are in-sample.",
+ "mean_residual": "-2.542e-15",
+ "multiplier_selected": null,
+ "n": 247,
+ "relative_change_from_n": {
+  "n_minus_1": "0.4065 percent",
+  "n_minus_2": "0.8163 percent"
+ },
+ "sum_squared_residuals": "33.0737285805"
+}
