@@ -1,4 +1,4 @@
-# STAGE 6 CALIBRATION ADDENDUM, VERSION 1.4, REVISION 7 (pre-countersignature; NOT COUNTERSIGNED)
+# STAGE 6 CALIBRATION ADDENDUM, VERSION 1.4, REVISION 8 (pre-countersignature; NOT COUNTERSIGNED)
 
 Status: final specification for countersignature. Not countersigned. Calibration constants NOT computed. Development verification NOT started. Held-out predictions PROHIBITED until countersignature and recorded freeze.
 
@@ -64,6 +64,14 @@ Status: final specification for countersignature. Not countersigned. Calibration
   (jj) Comparison policy v1.8 records the population reconciliation and its controls.
   No condition, threshold, eligibility rule, manifest or calibration mathematics has changed.
 
+- Version 1.4, revision 8 (this document). Revision 7 (STAGE6_CALIBRATION_ADDENDUM_v1.4_REV7_SUPERSEDED.md, sha256 0334e4ad6bfd87738d722e7a1aa6f9d8052b568401dcb8050f560cb4e19e8a89) is retained unchanged and superseded before countersignature. Changes from revision 7:
+  (kk) Identity of the frozen population. The approved class list (DEVELOPMENT_CALIBRATION_CLASS_LIST.csv) has SHA-256 f5ec041d392008fe4847e5f8649680717053074d4e0a6c3dc066a59f23f1c8e1 and 247 classes. Verifier v1.9 requires these values as arguments, --expected-frozen-sha256 and --expected-count, which must be taken from this record. It refuses any manifest that does not name them. The verifier previously trusted the frozen list named by the manifest it was checking; that gap is closed.
+  (ll) Exclusion reasons. Verifier v1.9 checks that every excluded class carries a non-empty exclusion_reason and that no eligible class carries one. Earlier verifier versions did not inspect this field.
+  (mm) Harness v1.9 passes 276 of 276 synthetic cases. It was run from a fresh extraction of pre-release archive 9c9c8f1b3fcbab79b2a1437430d0c4e284c54ac5dd553fa16b2249e0b7ea1bbf. Its log records that archive hash and the extraction identity.
+  (nn) G1 tools v7. The G1 suite fails if any expected source file is missing, and it no longer substitutes placeholders. Its log (39 of 39) records the same archive hash, zero substitutions and 21 sources checked. Disclosure: the bootstrap extraction contained placeholder bytes for COMPARISON_POLICY_v1.9.md and for the two logs until the runs overwrote the logs. Neither suite reads the policy file.
+  (oo) Checklist correction. The checklist line that referred to verifier v1.6 is replaced by a line referring to verifier v1.9.
+  No condition, threshold, eligibility rule, manifest or calibration mathematics has changed.
+
 ## 1. Relation to the frozen protocol
 - Governing documents: Stage 6 protocol v4, amendments v5 and v6, FREEZE_MANIFEST_v2 (sha256 fd07380c6074a37979ee35dc7262f8ee9baaa5022ae106510aa27edb8d7ad44f).
 - The primary held-out comparison, its acceptance rules, its reported result and the H1 to H4 criteria are unchanged. The original result is reported first in all outputs.
@@ -82,14 +90,14 @@ Status: final specification for countersignature. Not countersigned. Calibration
 - Reference self-test (sandbox): REFERENCE_SELFTEST_sandbox_v1.1.json, sha256 aa730fc61e47f54861da8babd9743853ba6ff47582555a63652242cc07393eaa.
 - Numpy build configuration (sandbox): NUMPY_BUILD_CONFIG_sandbox.json, sha256 22a4b8d8b85e45a45833740fc9acc275bf92a8f0849f0bafa657725a77a24bf2.
 - Final checks (revision 3; manifest-level and structural; no calibration output): FINAL_CHECKS_v1.4.py, sha256 9064f232f242edeb04f0e419c1f1288f5b55c12481353b1c451b590457a15f37; FINAL_CHECKS_v1.4.json, sha256 eb317b8e5ecd24cc52d6c5c56d160f0f677d081d7ac08efd640bd41959c99387 (21 of 21 checks passed).
-- Revision 7 artefacts (full SHA-256):
-- CALIBRATION_CONSTANTS_SCRIPT_v1.5.py: f5c55cbd6e2043266a9e561b9b5317624c2a4789578bc33d8c22a1a732801391 (calibration script v1.5 (metadata-first; unchanged))
-- CALIBRATION_VERIFY_v1.8.py: 8e9b97d39c63b74348fb53bfe0bc02181012d0b5975cee9eadd58f1c3473614b (independent verifier v1.8 (population reconciliation))
-- TEST_CALIBRATION_SCRIPT_v1.8.py: 42d7a462771f1e6fefc7ccf8104344816f9764c18abcf35969c71b26bf6fa109 (synthetic harness v1.8 (271 of 271; run from a fresh extraction))
-- CALIBRATION_SCRIPT_TEST_LOG_v1.8.json: cf82dbb4c3ffab03f799bb2636f16e23522ff39d2ce67d468843aff61f922afa (harness v1.8 log, produced in the fresh extraction)
-- COMPARISON_POLICY_v1.8.md: 06cb3f1fba8dc038cb4a965156bd13e91cbba71bb7bc2f52d42299a06c1c1c61 (comparison policy v1.8)
+- Revision 8 artefacts (full SHA-256):
+- CALIBRATION_CONSTANTS_SCRIPT_v1.5.py: f5c55cbd6e2043266a9e561b9b5317624c2a4789578bc33d8c22a1a732801391 (calibration script v1.5 (metadata-first; attached as a standalone file))
+- CALIBRATION_VERIFY_v1.9.py: 4888bda8b25e148690e99a0cd6c7e3d19aaf324d6c53e3ccbd2c0799eee4782e (independent verifier v1.9 (pinned population identity; exclusion reasons))
+- TEST_CALIBRATION_SCRIPT_v1.9.py: ce0dfe1cba6cdd3df5c2860c159e883e709126e39998cd202f929d7ed9a46484 (synthetic harness v1.9 (276 of 276; fresh extraction))
+- CALIBRATION_SCRIPT_TEST_LOG_v1.9.json: f31b267ebf5e7739a4ed9c3b6d34b951886b1272715239bb6bda536891eded06 (harness v1.9 log (archive and extraction recorded))
+- COMPARISON_POLICY_v1.9.md: 48e118418ed74245e6062991d603c0cb1ca8640ced3bcbc2eb37ccb295792767 (comparison policy v1.9)
 - SUCCESS_NULL_CRITERIA_v1.2.md: 2d6cf5032eb70214117ff665ea107c6660e29875ca873a9ce95bcdbd70240048 (success and null criteria v1.2 (D3, D4, D5 open))
-- G1_VERIFY_TESTS_v6.json: 38a6dc5f7049a47ce9ab0310b051852e0e3c6ec0e627ececabe4088475278d03 (G1 test log v6, produced in the fresh extraction (39 of 39))
+- G1_VERIFY_TESTS_v7.json: afe7737509bb7936697eeacff96a9a76102a26eae99b10c8793f372c60c123b0 (G1 test log v7 (39 of 39; zero substitutions; 21 sources))
 - Settings fingerprint of the held-out and development runs: 8ed588c2f41765097dded6d3f0cd85fb73ec132efb3cf29144b48be7a08916ae.
 - Held-out H = 150 dataset (268 records), canonical sha256: e397891541251cc626bb1ca6714868ee353597ca16a854e09100bc3ff209ee83.
 
@@ -181,7 +189,7 @@ Each variant has its own table. Disagreement between variants is reported, not r
 - The criteria cannot be changed after held-out predictions are generated or after any held-out Delta is seen.
 
 ## 11. Countersignature
-Research director: ______________________   Date: __________   Version: 1.4 (revision 7)
+Research director: ______________________   Date: __________   Version: 1.4 (revision 8)
 Recorded freeze hash: ______________________ (to be filled only after countersignature)
 
 ## 12. Freeze checklist
@@ -192,8 +200,8 @@ Recorded freeze hash: ______________________ (to be filled only after countersig
 [ ] Pool schema clarification (section 4A) and tolerance policy (section 5A) accepted (version 1.3)
 [ ] Readiness gate (section 4B, revision 2) accepted (version 1.4), before any development verification
 [ ] Success and null criteria (SUCCESS_NULL_CRITERIA_v1.2) decisions D3, D4 and D5 completed and countersigned (section 10A)
-[ ] Population reconciliation in verifier v1.8 reviewed (section ee)
-[ ] G1 tools v6 and their fresh-extraction logs reviewed (sections ff, gg, hh)
+[ ] Population reconciliation and pinned identity in verifier v1.9 reviewed (sections ee, kk, ll)
+[ ] G1 tools v7 and their fresh-extraction logs reviewed (sections ff, gg, nn)
 [ ] Verifier v1.6 code review (residual finiteness and malformed-row handling)
 [ ] Even and odd parity coverage: not a gate; implied by condition A (revision 3)
 [ ] Decision recorded on B1 sensitivity to the single-class conductor
