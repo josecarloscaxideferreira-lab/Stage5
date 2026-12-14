@@ -1,0 +1,12 @@
+{
+ "canonical_classes": 247,
+ "not_verified": {
+  "1155|1.1.1.5": "chi count does not match included zeros; lowest zero at or below 0.1"
+ },
+ "pending": 227,
+ "records_present": 20,
+ "status_counts": {
+  "NOT VERIFIED": 1,
+  "VERIFIED": 19
+ }
+}
