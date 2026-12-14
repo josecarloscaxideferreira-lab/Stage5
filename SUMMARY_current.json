@@ -1,12 +1,13 @@
 {
  "canonical_classes": 247,
  "not_verified": {
-  "1155|1.1.1.5": "chi count does not match included zeros; lowest zero at or below 0.1"
+  "1155|1.1.1.5": "chi count does not match included zeros; lowest zero at or below 0.1",
+  "1155|1.1.2.5": "chi count does not match included zeros; lowest zero at or below 0.1"
  },
- "pending": 227,
- "records_present": 20,
+ "pending": 224,
+ "records_present": 23,
  "status_counts": {
-  "NOT VERIFIED": 1,
-  "VERIFIED": 19
+  "NOT VERIFIED": 2,
+  "VERIFIED": 21
  }
 }
