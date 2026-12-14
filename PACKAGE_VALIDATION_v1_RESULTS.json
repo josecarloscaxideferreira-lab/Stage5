@@ -1,0 +1,138 @@
+{
+ "DL_tables_equal": true,
+ "ORD_equal": true,
+ "constants": {
+  "BOTTOM": {
+   "equal": true,
+   "held_out": 0.1,
+   "package": 0.1
+  },
+  "CAND": {
+   "equal": true,
+   "held_out": [
+    0.0,
+    0.01,
+    0.02,
+    0.03,
+    0.04,
+    0.05
+   ],
+   "package": [
+    0.0,
+    0.01,
+    0.02,
+    0.03,
+    0.04,
+    0.05
+   ]
+  },
+  "COUNT_TOL": {
+   "equal": true,
+   "held_out": 0.05,
+   "package": 0.05
+  },
+  "DIST_MIN": {
+   "equal": true,
+   "held_out": 0.02,
+   "package": 0.02
+  },
+  "LOWEST_MIN": {
+   "equal": true,
+   "held_out": 0.1,
+   "package": 0.1
+  },
+  "PHASE_LIMIT": {
+   "equal": true,
+   "held_out": 0.5,
+   "package": 0.5
+  },
+  "SEARCH_TOP": {
+   "equal": true,
+   "held_out": 0.09,
+   "package": 0.09
+  },
+  "SIGMA": {
+   "equal": true,
+   "held_out": [
+    -0.1,
+    1.1
+   ],
+   "package": [
+    -0.1,
+    1.1
+   ]
+  },
+  "STEPS": {
+   "equal": true,
+   "held_out": [
+    0.02,
+    0.01,
+    0.005
+   ],
+   "package": [
+    0.02,
+    0.01,
+    0.005
+   ]
+  },
+  "USE_TOP": {
+   "equal": true,
+   "held_out": 0.07,
+   "package": 0.07
+  }
+ },
+ "held_out_source_sha256": "6a3f5bcfaec0b9d339ec8ae200af54ec322ffe94d0fdcfde08f29f3b3ee97fc9",
+ "pass": true,
+ "record_runs": [
+  {
+   "H_eff": 150.0,
+   "conductor": 3,
+   "exponents": [
+    1
+   ],
+   "identical_records": true,
+   "seconds_each": [
+    2.7,
+    2.7
+   ],
+   "status_held_out_code": "VERIFIED",
+   "status_package": "VERIFIED"
+  },
+  {
+   "H_eff": 150.0,
+   "conductor": 35,
+   "exponents": [
+    1,
+    1
+   ],
+   "identical_records": true,
+   "seconds_each": [
+    6.8,
+    7.1
+   ],
+   "status_held_out_code": "VERIFIED",
+   "status_package": "VERIFIED"
+  },
+  {
+   "H_eff": 150.04,
+   "conductor": 105,
+   "exponents": [
+    1,
+    1,
+    1
+   ],
+   "identical_records": true,
+   "seconds_each": [
+    18.1,
+    18.0
+   ],
+   "status_held_out_code": "VERIFIED",
+   "status_package": "VERIFIED"
+  }
+ ],
+ "skipped_top_level_statements": [
+  "ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__))) -> NameError",
+  "os.chdir(ROOT) -> NameError"
+ ],
+ "top_level_statements_executed": 16
+}
