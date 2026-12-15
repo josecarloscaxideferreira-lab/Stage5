@@ -1,0 +1,55 @@
+{
+ "checks": {
+  "1_all_positions_accounted": {
+   "orphans": [],
+   "passed": true,
+   "pending": 217,
+   "recorded": 30
+  },
+  "2_single_classification": {
+   "name_mismatches": [],
+   "passed": true
+  },
+  "3_failures_and_diagnostics_preserved": {
+   "detail": {
+    "1155|1.1.1.5": true,
+    "1155|1.1.2.5": true
+   },
+   "passed": true
+  },
+  "4_attempts_separate": {
+   "attempt_classes_currently_pending": [
+    "1155|1.1.3.5"
+   ],
+   "attempt_classes_recorded_as_not_verified_without_diagnostics": [],
+   "incomplete_attempt_classes": [
+    "1155|1.1.3.5"
+   ],
+   "passed": true
+  },
+  "5_hashes_and_contiguity": {
+   "checkpoint_records_changed": [],
+   "checkpoint_records_checked": 30,
+   "gaps_in_completed_prefix": [],
+   "passed": true
+  },
+  "6_counts_reconcile": {
+   "frozen_list_length": 247,
+   "not_verified": 2,
+   "passed": true,
+   "pending": 217,
+   "summary_agrees": true,
+   "verified": 28
+  }
+ },
+ "class_list_sha256": "f5ec041d392008fe4847e5f8649680717053074d4e0a6c3dc066a59f23f1c8e1",
+ "counts": {
+  "NOT VERIFIED": 2,
+  "VERIFIED": 28,
+  "completed": 30,
+  "pending": 217
+ },
+ "frozen_list_length": 247,
+ "script_sha256": "eca5aa2b8ef60722d4cc543f680a6f6b2b7033dcd56fec7fd05b7a040792f821",
+ "status": "INCOMPLETE"
+}
