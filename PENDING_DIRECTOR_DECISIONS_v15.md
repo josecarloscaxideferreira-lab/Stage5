@@ -1,0 +1,13 @@
+# PENDING DIRECTOR DECISIONS v15 (not decided by this process; recommendations recorded, not adopted)
+
+Supersedes v14 for the rows below. Decisions D3 to D5, the divisor, the multiplier, the zero-variance rule and the sequencing route are as in v14, and remain open.
+
+1. Within-conductor pair-difference analysis. Recommendation received: include it as a secondary, exploratory robustness analysis, not as a replacement for the frozen primary comparison. If adopted, pre-specify the population (the eight frozen Stage 6 conductor strata), the weighting, and the uncertainty method. The eight pilot pairs are not equivalent to eight independent Stage 6 clusters. Not adopted. Decision: ______________________
+2. Scale-free score r. Recommendation received: specify it prospectively as a secondary descriptive measure only, with equal weight per eligible canonical class, exact log residuals, the eligible population, a zero-denominator rule, the largest class's share of the denominator, and equal-conductor-weighted sensitivity. Not a Stage 6 success criterion. Not adopted. Decision: ______________________
+3. G2 authorisation. The 247-class development verification, and any development D/F prediction, requires the director's written authorisation (gate 3 of DIRECTOR_DECISION_RECORD_v1). The 247-row pool table cannot be produced without it, because eligibility comes from verification status. Status: not authorised.
+4. Observation specification. OBSERVATION_SPEC_v1.md must fix the definition of O_full (statistic, prime exclusions, prime-power convention, normalisation, window, numerical parameters) and be hashed before any O_full is computed. Status: not drafted and not frozen. It is a scientific specification for the research owner to fix.
+5. Development contract. The three-file interface (pool table, frozen pool, manifest) is accepted as an interface design, subject to the conjugate rule corrected in DEVELOPMENT_CONTRACT_SOURCE_CHECK_v1.md. This is not execution certification. Status: interface accepted; no data generated.
+6. Independent check of the conjugate mapping against zero data. Required before readiness is interpreted. Status: not performed for development classes.
+7. Pilot audit. Closed as indicative (AUDIT_RECORD_PILOT_v3). Not evidence of Stage 6 transfer.
+8. Withdrawal of the c = 0.05 recommendation stands pending director review. Criteria v1.2 is unchanged. Candidate v7 is not freezable. G1 freeze is blocked. G2 is not authorised.
+9. Sequencing note. The reviewer's next step, generating the 247-class observation and prediction values, is G2 work and not a neutral data step. Its authorisation is a director decision, not a consequence of accepting the contract.
