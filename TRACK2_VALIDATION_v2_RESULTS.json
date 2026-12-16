@@ -1,0 +1,63 @@
+{
+ "all_pass": true,
+ "candidate_sha256": "1c502858f82eddddf020e5f2ebf8e225ba14e5d64b6e11fd2f791cafe1e32f46",
+ "checks": {
+  "C1_candidate_tables_equal_independent_tables": true,
+  "C2_multiplicative_all_99_primitive_characters": {
+   "failures": 0,
+   "pass": true
+  },
+  "C3_orthogonality_and_primitivity": {
+   "max_abs_orthogonality_sum": 1.249230841320113e-13,
+   "pass": true,
+   "primitive_all_99": true
+  },
+  "C4_conjugation_exponents_negate": {
+   "pass": true
+  },
+  "C5_candidate_equals_independent_at_primes_to_5000": {
+   "max_abs_difference": 0.0,
+   "pass": true,
+   "primes_checked": 667
+  },
+  "M1_held_out_counts": {
+   "counts": {
+    "canonical_classes": 268,
+    "primitive_characters": 528,
+    "real_characters": 8
+   },
+   "pass": true,
+   "protocol_values": {
+    "canonical_classes": 268,
+    "primitive_characters": 528,
+    "real": 8
+   }
+  },
+  "M2_development_counts": {
+   "counts": {
+    "canonical_classes": 247,
+    "primitive_characters": 479,
+    "real_characters": 15
+   },
+   "frozen_list_size": 247,
+   "pass": true,
+   "real": 15
+  },
+  "M3_held_out_primes_supported": {
+   "pass": true,
+   "primes_used": [
+    3,
+    5,
+    7,
+    13
+   ],
+   "supported_by_candidate": [
+    3,
+    5,
+    7,
+    11,
+    13
+   ]
+  }
+ }
+}
