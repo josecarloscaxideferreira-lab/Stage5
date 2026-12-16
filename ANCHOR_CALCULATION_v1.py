@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 # ANCHOR_CALCULATION_v1.py: reproduces the empirical in-sample mean squared log residual of the frozen
 # conductor-only model (D3 support). Both inputs are checked by SHA-256 BEFORE any value is read from them.
-# No multiplier or divisor is selected here.
+# The descriptive statistic is computed with divisor n, as one specified candidate convention. This implementation
+# does not constitute formal adoption of that divisor by the director. No multiplier is selected here.
 import csv, hashlib, json, math, sys
 CLASS_LIST = 'DEVELOPMENT_CALIBRATION_CLASS_LIST.csv'
 CLASS_LIST_SHA256 = 'f5ec041d392008fe4847e5f8649680717053074d4e0a6c3dc066a59f23f1c8e1'
