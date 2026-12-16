@@ -1,0 +1,19 @@
+{
+ "frozen_pool": {
+  "path": "/home/claude/handoff/REHEARSAL/DEVELOPMENT_FROZEN_POOL_REHEARSAL.csv",
+  "sha256": "d7566f62e21ea8991e65f91dd3d6d5a4f8fe0024eb35860a7bb9ada29f1376bb",
+  "expected_count": 247
+ },
+ "pool_table": {
+  "path": "/home/claude/handoff/REHEARSAL/fail_POOL_TABLE.csv",
+  "sha256": "b0f7da47e0887e79675ab75192a4fd5e2a337db07233bbb8d7feed91ee38dd92"
+ },
+ "provenance": {
+  "rehearsal": true,
+  "synthetic_predictions": true,
+  "real_observations": "historical stage6/audit/dev_obs.json values",
+  "status": "NOT SCIENTIFIC RESULTS; machinery rehearsal only",
+  "run": "fail",
+  "eligible": 246
+ }
+}

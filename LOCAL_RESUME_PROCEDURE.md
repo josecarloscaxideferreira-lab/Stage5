@@ -12,3 +12,12 @@
 8. Keep the two NOT VERIFIED records (1155|1.1.1.5, 1155|1.1.2.5) unchanged.
 
 Verification rule: unchanged. This procedure involves development zero verification only.
+
+9a. Final manifest, required for a complete run, created after the last record is written:
+    cd DEV_RUNNER_PACKAGE_v1 && sha256sum records/*.json > RECORDS_SHA256_FINAL.txt && cd ..
+    Then run step 9. A complete run without this manifest, or with a missing summary, exits 1.
+
+9. Reconcile (exit 0 = complete and all checks pass; exit 2 = incomplete, checks pass so far; exit 1 = a check failed):
+   Keep the layout: DEV_RUNNER_PACKAGE_v1/, LOGS/ and REPORTING/ side by side in one folder, with reconcile_247_v4.py in REPORTING/.
+   From that folder: python3 REPORTING/reconcile_247_v4.py ; the output is REPORTING/RECONCILIATION_v4_current.json. Exit 0 complete (all checks pass, summary and final manifest present); exit 2 incomplete with checks passing; exit 1 a check failed.
+10. Return to the project: the records/ folder, SUMMARY.json, the run logs, LOGS/ATTEMPTS_LOG.md and RECONCILIATION_v4_current.json.
