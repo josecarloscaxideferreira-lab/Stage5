@@ -1,0 +1,63 @@
+{
+ "overall_pass": true,
+ "prime_table_sha256": "453996101ad083bfdf5f0e14f428710950b303d9ff9516c6b942d99c622b309b",
+ "primes_up_to_1e8": 5761455,
+ "script_sha256": "1c502858f82eddddf020e5f2ebf8e225ba14e5d64b6e11fd2f791cafe1e32f46",
+ "tests": {
+  "T1_development_agreement": {
+   "classes": [
+    "105|1.1.1",
+    "105|1.1.2",
+    "105|1.1.3",
+    "105|1.1.4",
+    "105|1.1.5",
+    "105|1.2.1",
+    "105|1.2.2",
+    "105|1.2.3"
+   ],
+   "max_relative_difference": 0.0,
+   "pass": true
+  },
+  "T2_fast_vs_brute_conductor_143": {
+   "max_relative_difference_by_character": {
+    "(1, 1)": 2.358843663549618e-12,
+    "(3, 8)": 2.9539234355072686e-11,
+    "(5, 6)": 0.0
+   },
+   "pass": true
+  },
+  "T3_prime_endpoint": {
+   "J_abs_difference": 2.570014511094147e-13,
+   "cnt_brute": 68899,
+   "cnt_fast": 68899,
+   "pass": true,
+   "x": 99991.0
+  },
+  "T4_exact_power_boundaries": {
+   "cases": {
+    "2^26": {
+     "J_abs_difference": 4.3063966679090577e-10,
+     "agree": true
+    },
+    "2^26 minus 1": {
+     "J_abs_difference": 4.3063966679090577e-10,
+     "agree": true
+    },
+    "3^16": {
+     "J_abs_difference": 2.6942019811652505e-10,
+     "agree": true
+    },
+    "3^16 minus 1": {
+     "J_abs_difference": 2.6942019811652505e-10,
+     "agree": true
+    }
+   },
+   "pass": true
+  },
+  "T5_prime_table_coverage": {
+   "pass": true,
+   "pi_1e8": 5761455,
+   "primes_up_to_1e8": 5761455
+  }
+ }
+}

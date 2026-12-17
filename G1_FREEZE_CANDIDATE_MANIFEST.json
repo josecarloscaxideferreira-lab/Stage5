@@ -1,0 +1,126 @@
+{
+ "excluded_by_design": [
+  "GOVERNANCE_LOG.md (append-only; its hash is recorded at freeze time)",
+  "__pycache__"
+ ],
+ "files": [
+  {
+   "path": "CALIBRATION_CONSTANTS_SCRIPT_v1.2.py",
+   "sha256": "110f37e02a6ce3d8e1c272e6f5e8c97a7973edf8d3439646f4439808ddb76cf9"
+  },
+  {
+   "path": "CALIBRATION_CONSTANTS_SCRIPT_v1.3.py",
+   "sha256": "b641249312473ce9ce2e4f4aa3c3a05faf4385bd06e5293ddf6cac5b4039f82a"
+  },
+  {
+   "path": "CALIBRATION_CONSTANTS_SCRIPT_v1.4.py",
+   "sha256": "d837bfeaa320787fb8526ee7c0415e3ffe7b4aad523c664f951d8c86ba6b7da8"
+  },
+  {
+   "path": "CALIBRATION_SCRIPT_TEST_LOG_v1.3.json",
+   "sha256": "6932bb1fe8361ea2702078fb033fc33a99b36ed5c256a3aba8df1e78ea0b4add"
+  },
+  {
+   "path": "CALIBRATION_SCRIPT_TEST_LOG_v1.4.json",
+   "sha256": "e168b88aff67dd934ceb3f547d9a0e9471eb81f7d278b795fae509b0ff74d1c4"
+  },
+  {
+   "path": "CALIBRATION_VERIFY_v1.4.py",
+   "sha256": "a3a3c96fb57dc9eebbb37b08b3630e96ca7a3098fdf5d845df3df9d54f341b04"
+  },
+  {
+   "path": "COMPARISON_POLICY_v1.4.md",
+   "sha256": "d3fd5215b6f50c2456fd8603c420414d85ba605c256d019c4a9334bcea42b55e"
+  },
+  {
+   "path": "DEVELOPMENT_CALIBRATION_CLASS_LIST.csv",
+   "sha256": "f5ec041d392008fe4847e5f8649680717053074d4e0a6c3dc066a59f23f1c8e1"
+  },
+  {
+   "path": "DEVELOPMENT_VERIFICATION_PROCEDURE_v1.1.md",
+   "sha256": "d31d40d8fcde74697859dd5a206b265c789405a82f79f8ef5b040f99e925cc30"
+  },
+  {
+   "path": "EXECUTION_ENVIRONMENT_ARTIFACTS_sandbox.json",
+   "sha256": "6e545a5abd0fc4143ef7c6e62aeb02663e3dd939057a80adaac277216738c7fa"
+  },
+  {
+   "path": "EXECUTION_ENVIRONMENT_SPEC_v1.1.md",
+   "sha256": "9b4d5b86fb72cb5d3b6badaefc5667b059b68603355ce8c253c1bc06277d3df0"
+  },
+  {
+   "path": "FINAL_CHECKS_v1.4.json",
+   "sha256": "eb317b8e5ecd24cc52d6c5c56d160f0f677d081d7ac08efd640bd41959c99387"
+  },
+  {
+   "path": "FINAL_CHECKS_v1.4.py",
+   "sha256": "9064f232f242edeb04f0e419c1f1288f5b55c12481353b1c451b590457a15f37"
+  },
+  {
+   "path": "FREEZE_READINESS_PACKET_v6.md",
+   "sha256": "03bd5df026d3930598c6b48fe019dd58ea397bb2afdfd8ee5955f2f8b67c220d"
+  },
+  {
+   "path": "NUMPY_BUILD_CONFIG_sandbox.json",
+   "sha256": "22a4b8d8b85e45a45833740fc9acc275bf92a8f0849f0bafa657725a77a24bf2"
+  },
+  {
+   "path": "NUMPY_BUILD_CONFIG_sandbox_RAW.txt",
+   "sha256": "c8ced6f183186d973f7057875fcba63cd49cd66ce027a2c1d8cf432343df3727"
+  },
+  {
+   "path": "PENDING_DIRECTOR_DECISIONS.md",
+   "sha256": "6d79c067bc42bd60fcc6f2b657868f6d508c68d2a8398c6b5dd3c75e7ae14c72"
+  },
+  {
+   "path": "REFERENCE_SELFTEST_sandbox_v1.1.json",
+   "sha256": "aa730fc61e47f54861da8babd9743853ba6ff47582555a63652242cc07393eaa"
+  },
+  {
+   "path": "STAGE6_CALIBRATION_ADDENDUM_v1.2_FOR_COUNTERSIGNATURE.md",
+   "sha256": "a0b8332d521475d673d3667c166530bb318cdc8a452bf28fd09dfa14af6bdee6"
+  },
+  {
+   "path": "STAGE6_CALIBRATION_ADDENDUM_v1.3_FOR_COUNTERSIGNATURE.md",
+   "sha256": "5e1a8045194db09f3fee43a5d6d2309f93465bbd3e1f1271ae1640ffd9b37531"
+  },
+  {
+   "path": "STAGE6_CALIBRATION_ADDENDUM_v1.4_DRAFT_1_SUPERSEDED.md",
+   "sha256": "95c6e4752f4a7db54f2eff40d33d51c9ef0c790233e06fb1775cd8f114c57c5e"
+  },
+  {
+   "path": "STAGE6_CALIBRATION_ADDENDUM_v1.4_FOR_COUNTERSIGNATURE.md",
+   "sha256": "51d3e0a8438fecaa8e15c32b9d139cb67e498dccf05231775a7375bd9c5c70e5"
+  },
+  {
+   "path": "STAGE6_CALIBRATION_ADDENDUM_v1.4_REV2_SUPERSEDED.md",
+   "sha256": "b7d7289bb8ee0e1867bb4ebc94c6e43b2fbfdb4bb627b60082f22626525f1a5b"
+  },
+  {
+   "path": "SUPERSEDED_NOTE_CALIBRATION_TESTS_v1.1.md",
+   "sha256": "b0e4c3d1e5fd7b3264e1306d222ccc5d9fbe161110c85e144a90350262803135"
+  },
+  {
+   "path": "SUPERSEDED_NOTE_SCRIPT_v1.2.md",
+   "sha256": "c3a09a75c4d0c2b566c4fb8f124c67b78c32e581994f35c2d4d86d8ad4898336"
+  },
+  {
+   "path": "SUPERSEDED_NOTE_SCRIPT_v1.3.md",
+   "sha256": "34da50278c2f02693356e122d8670de29f6dad43a5c1a37bd3ff7d61197a14ab"
+  },
+  {
+   "path": "TEST_CALIBRATION_SCRIPT_v1.4.py",
+   "sha256": "61d0065a3950096addec537ac9789c808e77478511a87c80ce7a27978990bba3"
+  },
+  {
+   "path": "TEST_CASE_INVENTORY_v1.4.md",
+   "sha256": "b40ac040b399d54abb229dee21696bfdce258c663fc221d31d055e9530e7e28d"
+  },
+  {
+   "path": "VERIFICATION_SCOPE_STATEMENT_v1.1.md",
+   "sha256": "b71058d3adccc78b84ebffa18f5e51a351a5c4e4ea6db7070e9f4082cd33cc10"
+  }
+ ],
+ "generated_utc": "2026-12-12T18:54:40Z",
+ "package": "G1 candidate (not frozen; requires director countersignature and freeze record)"
+}

@@ -1,0 +1,51 @@
+{
+ "beta_identity_max_abs_error": 1.0408340855860843e-16,
+ "first_kernel_zero": 1.3643763538418412,
+ "identity_Delta_equals_2um_max_abs_error": 7.979727989493313e-15,
+ "kernel": {
+  "0.5": {
+   "grid_mean": 0.7926303740331079,
+   "sinc": 0.7932746281009271
+  },
+  "1.0": {
+   "grid_mean": 0.3214527860435536,
+   "sinc": 0.3231065549851611
+  },
+  "10.0": {
+   "grid_mean": 0.03810746018870926,
+   "sinc": 0.037336746659876976
+  },
+  "2.0": {
+   "grid_mean": 0.2157145633311412,
+   "sinc": 0.2159002879934741
+  },
+  "3.0": {
+   "grid_mean": 0.08585820601922468,
+   "sinc": 0.08465101298863019
+  },
+  "5.0": {
+   "grid_mean": 0.07453247071204205,
+   "sinc": 0.07549187074106256
+  }
+ },
+ "pilot": {
+  "corr_diag_error_share": 0.9933242879782236,
+  "d_standardised": 0.5562631701508365,
+  "mean_Delta": 0.002584697102550418,
+  "mean_Delta_over_delta_abs": 0.38605878904369373,
+  "mean_e_D2": 0.002610543199376278,
+  "mean_e_F2": 2.58460968258599e-05,
+  "mean_share2": 0.002358936894959839,
+  "median_share": 0.009353682650980487,
+  "n": 20,
+  "relative_error_reduction_r": 0.9900993414581167,
+  "rms_full_error": 0.005083905666498927,
+  "rms_residual_diag_minus_share": 0.005757715806675651,
+  "rms_share": 0.04856888813798232,
+  "sd_Delta": 0.004646536461958377,
+  "slope_diag_error_on_share": 1.0396013684672953
+ },
+ "pilot_sha256": "73a0ca97cce3192b8668abd5dc8a26c3f11c087bc33198f557e974d8a0c17dfd",
+ "rms_u_needed_for_delta_abs": 0.08182351006892823,
+ "window_W": 4.605170185988092
+}
